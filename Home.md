@@ -1,4 +1,4 @@
-<img src=""
+<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/RDA_img.png"
  alt="rda logo" title="logo" align="right" width="80" />
 ### Introductie
 
@@ -20,13 +20,7 @@ Hierbij wordt uit gegaan van een aantal veronderstellingen:
 ###Disclaimer
 Als je op zoek bent naar _data science-achtige_ moeilijke dingen - die zul je hier niet vinden. Alhoewel uitermate spannend, zijn die in het domein waar dit project zich op richt niet heel vaak zinvol. Verwacht dan ook geen zaken zoals text analytics, statistische modellen of complexe algoritmes. Dat neemt niet weg dat er op GitHub vast heel veel goeie (en moeilijke) Python en R projecten te vinden zijn die dat wel in zich hebben en waar je je tanden op stuk kunt bijten. 
 
-###Status januari 2017
-Het open source project is opgezet door ondergetekende. Doelstellingen van deze eerste aanzet zijn:
-- We hebben nu met name energie gestoken in het opzetten van de structuur en minder in het toevoegen van daadwerkelijke analyses.
-- Hiermee hopen we in een korte termijn het concept te kunnen beproeven (uiteraard moeten we daarvoor meer analyses toe voegen)
-- Tevens helpt dit om het initiatief 'tastbaar' te maken.
+###Status maart 2017
+Het open source project is opgezet en de eerste functionele beschrijvingen zijn beschikbaar.  
 
-Joris Joppe
-(joris (at) analys.io)
 
->*Wat je over Joris moet weten:* vooral dat hij geen programmeur is (wel accountant en oprichter van analys.io). En verder dat hij weinig ervaring heeft met open source of de ondoorgrondelijke wegen van GitHub. Suggesties voor verbetering worden, mits voorzichtig gebracht, op hun merites beoordeeld en mogelijk opgevolgd. Meer informatie over Joris kun je [hier](https://nl.linkedin.com/in/jorisjoppe) vinden.
