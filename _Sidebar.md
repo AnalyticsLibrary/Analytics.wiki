@@ -20,4 +20,4 @@ Algemeen
 
 [PowerBI](https://github.com/AnalyticsLibrary/Analytics/wiki/PowerBI)
 
-[SQL](https://github.com/AnalyticsLibrary/Analytics//SQL)
+[SQL](https://github.com/AnalyticsLibrary/Analytics/SQL)
