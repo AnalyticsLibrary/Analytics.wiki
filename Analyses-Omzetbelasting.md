@@ -4,6 +4,6 @@
 
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
-|H001|Overzicht transacties met afnemers en leveranciers waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
+|[H001](https://github.com/AnalyticsLibrary/Analytics/wiki/H001-afwijkende-BTW)|Overzicht transacties met afnemers en leveranciers waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
 |[H002](https://github.com/AnalyticsLibrary/Analytics/wiki/H002-BTW-niet_Nederlandse-relaties)|Overzicht van transacties met niet-Nederlandse afnemers en leveranciers met btw.|
 |H003      |Overzicht van omzet en btw per afnemer.|
