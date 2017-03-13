@@ -6,10 +6,8 @@ In deze sectie van de Wiki zijn de functionele beschrijvingen van analyses opgen
 
 |Domein                                          |
 |:-----------------------------------------------|
-|Verkennende analyses                            |
-|Financiering en werkkapitaal                    |
-|Salaris en loonbelasting                        |
-|[Omzetbelasting](https://github.com/JorisJoppe/RDA/wiki/Analyses-Omzetbelasting)                                  |
-|...                                             |
-|...                                             |
+|[Verkennende analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/Verkennende-analyses)|
+|[Financiering en werkkapitaal](https://github.com/AnalyticsLibrary/Analytics/wiki/Financiering-en-werkkapitaal)|
+|[Salaris en loonbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Salaris-en-loonbelasting)|
+|[Omzetbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Omzetbelasting)|
 |...                                             |
