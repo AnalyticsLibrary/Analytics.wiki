@@ -1,5 +1,5 @@
 <img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/ACL_Software_and_Consulting_logo.jpg"
- alt="rda logo" title="logo" align="right" width="80" />
+ alt="rda logo" title="logo" align="right" width="100" />
 In deze folder worden batch bestanden opgeslagen die door ACL gebruikt worden om auditfiles te importeren. 
 
 ### Doelstelling
