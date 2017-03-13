@@ -1,2 +1,2 @@
-<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/Power-BI-logo.png" alt="rda logo" title="logo" align="right" width="80" />
+<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/logo_powerBI.jpg" alt="rda logo" title="logo" align="right" width="80" />
 ##Verstand van PowerBI?? We kunnen je hulp goed gebruiken.....
