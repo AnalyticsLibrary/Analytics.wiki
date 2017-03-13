@@ -1,5 +1,5 @@
 <img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/ACL_Software_and_Consulting_logo.jpg"
- alt="rda logo" title="logo" align="right" width="80" />
+ alt="rda logo" title="logo" align="right" width="100" />
 De interpretatie en het efficiënt gebruik van ACL wordt in belangrijke mate vergroot als scripts op een consistente wijze tot worden geschreven. De scripts die onderdeel uit maken van de RDA zullen daarom zoveel als mogelijk de volgende conventies hanteren:
 
 ####Voor het ACL project
