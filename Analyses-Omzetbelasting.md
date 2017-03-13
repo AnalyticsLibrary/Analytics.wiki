@@ -1,0 +1,9 @@
+<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/RDA_img.png"
+ alt="rda logo" title="logo" align="right" width="80"/>
+##Functionele beschrijvingen - `domein BTW`
+
+|Referentie|Beschrijving                                                                                   |
+|:---------|:----------------------------------------------------------------------------------------------|
+|[H001](https://github.com/JorisJoppe/RDA/wiki/H001---afwijkende-BTW)|Overzicht transacties met afnemers en leveranciers waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
+|[H002](https://github.com/JorisJoppe/RDA/wiki/H002-BTW-niet_Nederlandse-relaties)|Overzicht van transacties met niet-Nederlandse afnemers en leveranciers met btw.|
+|H003      |Overzicht van omzet en btw per afnemer.|
