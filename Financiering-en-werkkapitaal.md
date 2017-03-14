@@ -6,5 +6,5 @@ De analyses in het domein financiering en werkkapitaal ondersteunen bij het verk
 
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
-|B001|Overzicht van ratio's per maand|
-|B002|Overzicht werkelijke betaaltermijnen|
+|[B001](https://github.com/AnalyticsLibrary/Analytics/wiki/B001-Overzicht-van-ratio's-per-maand)|Overzicht van ratio's per maand|
+|[B002](https://github.com/AnalyticsLibrary/Analytics/wiki/B002-Overzicht-werkelijke-betaaltermijnen)|Overzicht werkelijke betaaltermijnen|
