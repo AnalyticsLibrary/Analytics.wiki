@@ -6,6 +6,6 @@ De analyses in het domein salaris en loonbelasting ondersteunen bij het verkrijg
 
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
-|G001|Cijferbeoordeling ingehouden loonbelasting per periode|
+|[G001](https://github.com/AnalyticsLibrary/Analytics/wiki/G001-Cijferbeoordeling-ingehouden-loonbelasting)|Cijferbeoordeling ingehouden loonbelasting per periode|
 |G002|Inschatting werkkostenregeling|
 |G003|Controle op inhouding werknemersverzekeringen|
