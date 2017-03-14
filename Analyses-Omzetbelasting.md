@@ -2,6 +2,8 @@
  alt="rda logo" title="logo" align="right" width="80"/>
 ##Functionele beschrijvingen - `domein BTW`
 
+Analyses in het BTW domein hebben als doel het ondersteunen van aansluitingen, identificeren van mogelijke fouten, risco's of onjuistheden in de wijze waarop de BTW in de administratie is geregistreerd en wordt aangegeven.
+
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
 |[H001](https://github.com/AnalyticsLibrary/Analytics/wiki/H001-afwijkende-BTW)|Overzicht transacties met afnemers en leveranciers waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
