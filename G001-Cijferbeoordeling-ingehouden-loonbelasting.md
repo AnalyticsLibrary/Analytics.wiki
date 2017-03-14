@@ -4,7 +4,7 @@
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving||
 |Doelstelling||
-|Functionele beschrijving|  |
+|Functionele beschrijving||
 |Gebruikte data||
 |Randvoorwaarden||
-|Verwijzingen||
+|Verwijzingen|nog aan te vullen|
