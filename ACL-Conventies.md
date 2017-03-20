@@ -2,7 +2,7 @@
  alt="rda logo" title="logo" align="right" width="100" />
 De interpretatie en het efficiënt gebruik van ACL wordt in belangrijke mate vergroot als scripts op een consistente wijze tot worden geschreven. De scripts die onderdeel uit maken van de RDA zullen daarom zoveel als mogelijk de volgende conventies hanteren:
 
-###Voor het ACL project
+### Voor het ACL project
 * tabellen gebruik voor de analyse worden ingelezen en in het ACL project opgeslagen in een input-folder
 * gegenereerde output wordt in het ACL project opgeslagen in een ouput-folder
 * eventueel gecreëerde tussenbestanden worden na afronding van het script geautomatiseerd verwijderd
