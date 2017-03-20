@@ -3,9 +3,10 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
+|Omschrijving|Saldibalans per periode|
+|Doelstelling|Deze analyse toont de saldi op het niveau van grootboekrekeningen per periode waarin geboekt is. Hiermee kan eenvoudig worden vast gesteld of sprake is van een seizoenspatroon of andere fluctuaties en welke verbanden tussen grootboekrekeningen of groepen daarvan kunnen worden gelegd.|
+|Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalledger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). 
+Vervolgens |
 |Gebruikte data||
 |Randvoorwaarden||
 |Verwijzingen|nog aan te vullen|
