@@ -8,4 +8,4 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens dient de data in een matrix te worden getoond met op de verticale as het veld `accID` en `accDesc`  en op de horizontale as de periodes (`periodNumber`) eventueel gecombineerd met het boekjaar. In de matrix wordt de som van de bedragen uit het veld `trLine_amnt` getoond.|
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|
