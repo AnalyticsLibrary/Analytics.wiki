@@ -9,3 +9,4 @@ Analyses in het BTW domein hebben als doel het ondersteunen van aansluitingen, i
 |[H001](https://github.com/AnalyticsLibrary/Analytics/wiki/H001-afwijkende-BTW)|Overzicht transacties met afnemers en leveranciers waarvoor het btw% niet gelijk is aan het algemene tarief of het lage tarief|
 |[H002](https://github.com/AnalyticsLibrary/Analytics/wiki/H002-BTW-niet_Nederlandse-relaties)|Overzicht van transacties met niet-Nederlandse afnemers en leveranciers met btw.|
 |[H003](https://github.com/AnalyticsLibrary/Analytics/wiki/H003-Overzicht-van-omzet-en-btw-per-afnemer)|Overzicht van omzet en btw per afnemer.|
+|[H004](https://github.com/AnalyticsLibrary/Analytics/wiki/H004-aansluiting-aangifte-btw) |Aansluiting aangifte BTW.|
