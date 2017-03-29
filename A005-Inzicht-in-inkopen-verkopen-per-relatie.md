@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
-|Randvoorwaarden||
+|Omschrijving|Overzicht van inkopen en verkopen per relatie|
+|Doelstelling|Inzicht krijgen in omvang van inkopen per leverancier en verkopen per klant. Bijvoorbeeld om afhankelijkheden te identificeren en een beeld te krijgen van volume van transacties per relatie. |
+|Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `customersSuppliers` aan elkaar gekoppeld worden op basis van de sleutel `custSupID`(relatienummer). De analyse gaat vervolgens uit van de factuurwaarde geboekt op debiteuren of crediteuren (op basis van RGS label: `leadReference` = BVorDebHad voor debiteuren, BSchCreHac voor crediteuren) waarvan de BTW wordt afgetrokken (waarde van het veld `vatAmnt`). Output bestaat uit een overzicht van relaties met totaal factuurwaarde, aantal facturen, aantal credit nota's en gemiddelde factuurwaardes.|
+|Gebruikte data|XAF: `header`, `transactions`, `customersSuppliers`|
+|Randvoorwaarden|geen|
 |Verwijzingen|nog aan te vullen|
