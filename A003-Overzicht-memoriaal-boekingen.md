@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
+|Omschrijving|Overzicht van via memoriaal geboekte transacties|
+|Doelstelling|Inzicht verkrijgen in aard en omvang van handmatig geboekte journaalposten per periode.|
+|Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens worden alle transacties van de memoriaal-dagboeken gefilterd uit de tabel `transactions`. Omdat dit meerdere dagboeken kunnen zijn, genereert de analyse eerst een overzicht van gebruikte dagboeken (`jrnID` en `desc`) zodat bepaald kan worden wat de relevante dagboeken zijn. De analyse bestaat derhalve uit twee stappen. De tweede stap wordt pas uitgevoerd op het moment dat bekend is welke dagboeken moeten worden onderzocht.|
+|Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden||
 |Verwijzingen|nog aan te vullen|
