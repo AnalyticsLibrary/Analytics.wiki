@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
-|Randvoorwaarden||
+|Omschrijving|Matrix met totalen van transacties per combinatie grootboekrekening/dagboek|
+|Doelstelling|De matrix geeft inzicht in de wijze waarop de administratie wordt gevoerd en of sprake is van reguliere of afwijkende boekingspatronen.|
+|Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens wordt een matrix (crosstabulate) opgebouwd met op één as de grootboekrekeningen (`accID`), omschrijvingen (`accDesc`) en eventueel de bijbehorende RGS-code (`leadReference`). De andere as toont de dagboeken (`jrnID`). In de matrix wordt de som van de geboekte bedragen opgenomen (`amnt` eventueel gecombineerd met `amntTp` om het juiste teken te bepalen.|
+|Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
+|Randvoorwaarden|geen|
 |Verwijzingen|nog aan te vullen|
