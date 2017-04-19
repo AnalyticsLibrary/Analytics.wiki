@@ -11,8 +11,9 @@
 |Verwijzingen|nog aan te vullen|
 
 Definities van ratio's voor deze analyse:
+
 |Ratio|formule|
-|:--------------------|:---------------------------------------------------------|
+|:-----------------------------|:---------------------------------------------------------|
 |Current Ratio|vlottende activa `Blim` `BEff` `BVor` `BPro` `BVrd` / kort vreemd vermogen `BSch`|
 |Quick Ratio|vlottende activa `Blim` `BEff` `BVor` / kort vreemd vermogen `BSch`|
 |Solvabiliteit|eigen vermogen `BEiv` / totaal vermogen `BEiv` `BAad` `BVrz` `BLas` `BSch`|
