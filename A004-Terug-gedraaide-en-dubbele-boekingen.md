@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
-|Randvoorwaarden||
+|Omschrijving|Terug gedraaide of dubbele boekingen|
+|Doelstelling|Inzicht in boekingen die mogelijk rond periode-einde zijn gemaakt en weer terug zijn geboekt of transacties die mogelijk ten onrechte dubbel zijn geboekt. De analyse laat ruimte om te bepalen wanneer sprake is van een dubbele of terug gedraaide boeking (zie functionele beschrijving voor meer toelichting)|
+|Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer).|
+|Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
+|Randvoorwaarden|Geen|
 |Verwijzingen|nog aan te vullen|
