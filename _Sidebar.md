@@ -14,6 +14,8 @@ Algemeen
 * [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies)
 * [Import](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Import)
 
+[Easy2Analyse](https://github.com/AnalyticsLibrary/Analytics/wiki/Easy2Analyse)
+
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
 
 [LavaStorm](https://github.com/AnalyticsLibrary/Analytics/wiki/Lavastorm)
