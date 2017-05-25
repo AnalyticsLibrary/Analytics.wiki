@@ -12,6 +12,7 @@
 |Verwijzingen|nog aan te vullen|
 
 Op basis van RGS versie 1.1 (eerste vier tekens van het `leadReference`) gelden de volgende default waardes
+
 |Label|Omschrijving|Default|
 |:------------|:---------------|:---------------------------------------------------------|
 |BIva|Immateriële vaste activa|debet|
