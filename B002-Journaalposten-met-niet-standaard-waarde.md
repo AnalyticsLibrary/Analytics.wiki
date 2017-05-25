@@ -10,3 +10,33 @@
 |Randvoorwaarden|RGS|
 |Overige opmerkingen||
 |Verwijzingen|nog aan te vullen|
+
+Op basis van RGS versie 1.1 (eerste vier tekens van het `leadReference`) gelden de volgende default waardes
+|sectie|toelichting|
+|:------------|:---------------|:---------------------------------------------------------|
+|Label|Omschrijving|Default|
+|BIva|Immateriële vaste activa|debet|
+|BMva|Materiële vaste activa|debet|
+|BFva|Financiële vaste activa|debet|
+|BEff|Effecten|debet|
+|BEiv|Eigen vermogen|credit|
+|BVrz|Voorzieningen|credit|
+|BLas|Langlopende schulden|credit|
+|BLim|Liquide middelen|debet|
+|BVor|Vorderingen|debet|
+|BSch|Kortlopende schulden|credit|
+|BVrd|Voorraden|debet|
+|BPro|Projecten|debet|
+|WPer|Personeelskosten|debet|
+|WAfs|Afschrijvingen|debet|
+|WBed|Overige bedrijfskosten|debet|
+|WKpr|Inkoopwaarde van de omzet|debet|
+|WOmz|Omzet|credit|
+|WWiv|Wijziging voorraden|debet/credit|
+|WOvb|Overige bedrijfsopbrengsten|credit|
+|WVhe|Vrijval herwaarderingsreserve en egalisatierekeningen|credit|
+|WFbe|Financiële baten en lasten|debet/credit|
+|WBbe|Buitengewone baten en lasten|debet/credit|
+|WAad|Aandeel derden|debet/credit|
+|WBel|Belastingen|debet/credit|
+|WNer|Netto resultaat|debet/credit|
