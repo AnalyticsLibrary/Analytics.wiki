@@ -9,3 +9,10 @@
 |Gebruikte data|XAF: `header`, `transactions`, `customersSuppliers`|
 |Randvoorwaarden|geen|
 |Verwijzingen|nog aan te vullen|
+
+Voorbeelden van kwaliteitsindicatoren op masterdata zijn:
+* validatie van IBAN (landcode, 11-proef, bestaande BIC code)
+* overeenkomst eerste twee tekens van BTW code met landcode van adres
+* email-adres: aanwezigheid van het @-teken en een punt in het gedeelte van de string na het @-teken
+* dubbel voorkomende KVK nummers
+* dubbel voorkomende IBAN nummers
