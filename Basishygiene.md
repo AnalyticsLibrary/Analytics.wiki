@@ -16,4 +16,4 @@ Analyses in de categorie basishygiene hebben als doel om generieke controles uit
 |[B008](https://github.com/AnalyticsLibrary/Analytics/wiki/B008-Aansluiting-sub-deb)|Aansluiting subadministratie debiteuren|
 |[B009](https://github.com/AnalyticsLibrary/Analytics/wiki/B009-Aansluiting-sub-cred)|Aansluiting subadministratie crediteuren|
 |[B010](https://github.com/AnalyticsLibrary/Analytics/wiki/B010-Boekingen-buiten-periode)|Boekingen buiten periode|
-|[B011](https://github.com/AnalyticsLibrary/Analytics/wiki/B011-Afwijkende-boekingen-lev)|Afwijkende boekingen leveranciers|
+|[B011](https://github.com/AnalyticsLibrary/Analytics/wiki/B011-Afwijkende-boekingen-leveranciers)|Afwijkende boekingen leveranciers|
