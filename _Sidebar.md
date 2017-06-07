@@ -19,6 +19,8 @@ Algemeen
 
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
 
+[Invantive-SQL](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive)
+
 [LavaStorm](https://github.com/AnalyticsLibrary/Analytics/wiki/Lavastorm)
 
 [PowerBI](https://github.com/AnalyticsLibrary/Analytics/wiki/PowerBI)
