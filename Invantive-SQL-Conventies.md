@@ -1,16 +1,17 @@
-SQL has many practical implementations based upon a solid theoretical foundation. Of course, vendors vary in the way they've implemented set theory, as does our own SQL engine. But in general if you have had sufficient training in logic and math, you can easily formulate your queries and requests.
+SQL kent vele praktische implementaties gebaseerd op een solide, theoretische fundering. Leveranciers zullen uiteraard verschillen in de manier waarop ze deze theorie implementeren, evenzo als onze eigen SQL engine. Maar over het algemeen, wanneer je voldoende bent opgeleid wat betreft logica en wiskunde, zou je gemakkelijk je vragen verzoeken moeten kunnen formuleren. 
 
-However, SQL can also easily be abused by applying it as a language in scenarios where it is just not fit. Trying to build a Turing machine in SQL? Sure, it is possible, but not recommended. Calculate sinus of a number using solely SQL? Go ahead, feasible, but I would recommend switching to a language more suitable for mathematical formulas.
+Echter, SQL kan ook gemakkelijk worden misbruikt door deze toe te passen als een taal binnen scenarios waar dit niet past. Een Turing machine bouwen in SQL? Natuurlijk, dit is mogelijk, maar niet aan te raden. De sinus van een getal berekenen met uitsluitend SQL? Ga je gang, uitvoerbaar, maar ik zou aanraden om te wisselen naar een taal die beter geschikt is voor wiskundige formules.
 
-And in the rest of cases where SQL is a good language of choice, there are multiple ways to achieve a correct result and even yet more ways to achieve a seemingly correct result.
+En in de van de gevallen waar SQL wel een goede taal van keuze is, zijn er meerdere manieren om tot een correct resultaat te komen en zelf nog meer manieren om tot een ogenschijnlijk correct resultaat te komen.
 
-The approach chosen is often related to the vendor-specific functionality, such as with Oracle 6 where you only had the rule-based optimizer and even slightly confusing semantic similarities and differences between '' and null.
+De gekozen aanpak is vaak gerelateerd aan de leverancier-specifieke functionaliteit, zoals met Oracle 6, waar je alleen de regel-gebaseerde optimizer had en zelf lichtelijk verwarrende semantische overeenkomsten en verschillen had tussen '' en null.
 
-But even on a vendor-specific platform, there are a number of rules of thumb that when applied dramatically improve the correctness and maintainability of SQL statements. We require these rules to have been applied on code before we accept cases on our SQL engine (unless it is of course a case where applying the rules works around a problem in our SQL engine).
+Maar zelfs op een leverancier-specifiek platform zijn er een aantal vuistregels, die wanneer toegepast, de juistheid en onderhoudbaarheid drastisch verbeteren. 
+Wij vragen dat deze regels zijn toegepast op code voordat we zaken op onze SQL-engine accepteren (tenzij het natuurlijk een geval is waarbij het toepassen van de regels een probleem in onze SQL-engine omzeilt).
 
 ## Gebruik Kolomindeling
 
-Although screens have become wider and wider, using columns to lay-out your code makes it easier to spot bugs. The lay-out contains always at least two columns as in:
+Ondanks dat schermen steeds breder en breder worden, het gebruik van kolommen om je code in te delen maakt het gemakkelijker om fouten in je code te vinden:
 
     select EXPRESSION
     ,      EXPRESSION
@@ -24,73 +25,74 @@ Although screens have become wider and wider, using columns to lay-out your code
     order
     by     EXPRESSION
 
-The first column contains the keywords like 'select', 'from', 'update', etc. The width in characters is determined by the length of the most frequent keyword 'select' plus one character for the space. Some combined keywords like 'order by' are longer and therefore split across two lines.
+De eerste kolom bevat de sleutelwoorden zoals 'select', 'from', 'update', etc. De breedte in karakters is bepaald door de lengte van het meest voorkomende sleutelwoord 'select' plus een karakter voor de spatie. Sommige gecombineerde sleutelwoorden zoals 'order by' zijn langer en worden daarom gesplitst over twee regels.
 
-The comma-separator and other separators are always placed in prefix notation on the left side of the line. Why? Because combined with the line comment '--' this makes it easy to comment out any line of code in the same way without thinking, whether it is an expression early in the list, in the middle or at the end.
+De komma-scheider en andere scheiders worden altijd in de voorvoegselnotatie aan de linkerkant van de regel geplaatst. Waarom? Omdat dit samen met de regelopmerking '--' het gemakkelijk maakt een regel uit te sterren zonder na te denken, of het nu een uitdrukking vroeg in de lijst is, in het midden og aan het eind. 
 
-The 'and' is also considered a separator. Sometimes the and-ed arguments are simple and short, and in that case it is justifiable to put them together on one line. But in general each 'and' has some business background and putting them each on an individual line gives you space for explain the business background in a line comment before the 'and'.
+De 'and' wordt ook als scheider beschouwd. Soms zijn de 'and-ed' argumenten simpel en kort, en in dat geval is het gerechtvaardigd om ze samen op een regel te plaatsen. Maar over het algemeen heeft elke 'and' een zakelijke achtergrond en het plaatsen hiervan op een eigen regel geeft je de ruimte deze zakelijke achtergrond te beschrijven in regel opmerking voor de 'and'.
 
-The 'and' and 'or' are hard to read and understand when precedence is not explicitly given using '(' and ')'. Also, or-optimization is a matter in itself. Combined with the relative low frequency of 'or' it is better to consider a subordinate of the and-s and format them as given in the example.
+De 'and' en 'or' zijn lastig te lezen en begrijpen wanneer het voorafgaande niet expliciet is aangegeven met '(' en ')'. Verder is 'or-optimalisatie' een op zichzelf staand geval.
 
-In expressions, always type a space after a comma, colon, semi-colon, question mark and exclamation mark. Just as in English. This always signals a good location for line breaks on a space-constrained viewing device. But proper spacing also helps the human eye understand the structure.
+Type bij uitdrukkingen altijd een spatie achter een komma, dubbele punt, puntkomma, vraagteken en uitroepteken. Net als in het Nederlands. Dit duidt altijd een goede plek aan voor lijnonderbrekingen wanneer bekeken op een apparaat met beperkte ruimte. Maar juiste spatiëring helpt het menselijk oog ook met het begrijpen van de structuur.
 
-Want to learn more about the impact of lay-out on worker productivity and risk management? Although old, my personal favorite is still: Ergonomics at Work by David J. Oborne due to it's accessibility, well-chosen samples and solid theoretical foundation. Available for a few dollars at Amazon.
+Meer leren over de impact van indeling op de productiviteit van medewerker en risicobeheer? Hoewel oud, mijn persoonlijke favoriet is nog steeds: Ergnomics at Work door David J. Oborne om zijn toegankelijkheid, goed gekozen voorbeelden en stevige theoretische fundering. Vekrijgbaar voor een paar euro op Amazon.
 
 ## Kleine letters waar mogelijk
 
-An essential part of well maintainable and analyzable code is the use of mixed or lower case characters as opposed to upper case character. What? Yes, it is an essential part. Thorough investigation on programmer productivity in maintenance and coding by parties such as IBM and Microsoft have shown this to have a major impact on these aspects and therefore quality and costs.
+Een essentieel onderdeel van goed te onderhouden en te analyseren code is het gebruik van gemengde of kleine letters en niet hoofdletters. Wat? Ja, het is een essentieel onderdeel. Grondig onderzoek naar de productiviteit van een programmeur binnen onderhoud en coderen bij partijen als IBM en Microsoft laten zien dat dit een grote impact heeft op deze aspecten en daarom ook op kwaliteit en kosten. 
 
-The human eye does not scan each individual character, but recognizes the shape of a word. These two representations of words have similar shapes: "IBM" and "HAL" when looked at a from a distance. Both occupy a rectangular area. But these two are totally different: "ibm" and "hal". "ibm" has a separate dot somewhere on hte left and an extending line above the text in the middle. Whereas "hal" lines above the text on the left and right.
+Het menselijk oog scant niet ieder karakter individueel maar herkent de vorm van het woord. Deze twee representaties van een woord hebben soortgelijke vormen: "IBM" en "HAL" wanneer van een afstand bekeken. Beide bezetten een rechthoekig gebied. Maar deze twee zijn compleet verschillend: "imb" en "hal". "ibm" heeft een losse punt ergens aan de linkerkant en een uitgestrekte streep boven het midden van de tekst. 
 
-Therefore, do not use uppercase only unless you can justify the use.
+Gebruik daarom niet enkel hoofdletters, behalve wanneer je het gebruik ervan kan rechtvaardigen. 
 
-And even with mixed case, only apply it when you apply it consistently. For the same reasons as mentioned before, the human eye does not recognize easily "myBestMethod" and "mybestmethod" (or "my_best_method") as the same.
+En zelf in het geval van gemengd hoofdlettergebruik, pas deze alleen toe wanneer dit consequent gebeurt. Om dezelfde redenen als eerder genoemd, het menselijk oog herkent "myBestMethod" en "mybestmethod" (of "my_best_method") niet gemakkelijk als hetzelfde. 
 
 ## Commentaarstijl
 
-I typically use comment possibilities for two unrelated types of activities:
+Gewoonlijk gebruik ik de mogelijkheid tot opmerkingen voor twee niet verwante activiteiten:
 
-* Explain what the code should do in business language and/or describe non-obvious motivations to choose a specific implementation approach.
-* Tool for refactoring and debugging code, for instance when analyzing the data for discrepancies between my expectations and the actual outcome.
+* Uitleg over wat de code zou moeten doen in zakelijk taalgebruik en/of het beschrijven van beweegredenen om te kiezen voor een specifieke benadering van implementatie.
+* Als een stuk gereedschap voor 'refactoring' and 'debugging' van code, bijvoorbeeld wanneer het analyseren van de data zorgt voor discrepanties tussen mijn verwachtingen en de werkelijke uitkomst.
 
-The comment for the first type of activity is typically long lasting, whereas the second type is temporary. To be able to comment out large parts of the code during the second type of activity, it is easier to use /*..*/ style. However, /*..*/ can not be nested, so for the first type of activity it is better to use another commenting style.
+De opmerking voor de eerste vorm van activiteit is gewoonlijk langdurig, waar de tweede vorm tijdelijk is. Om in staat te zijn grote stukken van de code uit te sterren tijdens de tweede vorm van activiteit, is het gemakkelijker om de /*..*/ stijl te gebruiken. Echter kan /*..*/ niet worden genest, dus voor de eerste activiteitssoort is het beter om een andere vorm van 'uitsterstijl' te kiezen.
 
-Luckily enough SQL supports also the line-comment mode using '--'. Therefore it provides better results when you use '--' for comment describing what the code should do and /*..*/ solely for debugging, refactoring and analysis.
+Gelukkig ondersteunt SQL ook de regel-opmerking modus met '--'. Daarom levert dat betere resultaten op wanneer je '--' gebruikt voor opmerkingen over wat de code zou moeten doen en /*..*/ slechts voor 'debugging', 'refactoring' en analyse.
 
-## Inline Views
+## Inline Weergaves
 
-In the two-column layout described above, you can of course still have an inline view in a from-clause, such as:
+In de twee-kolom indeling hierboven beschreven, kun je uiteraard nog een inline-weergave hebben binnen een from-clausule, zoals:
 
     select EXPRESSSION
     from   ( select EXPRESSION
              from TABLE
            )
 
-In these cases, just format the inline view also in two columns. After that, place the formatted inline view in column 2 after the 'from', effectively giving you three columns.
+In deze gevallen, formatteer de inline-weergave ook in twee kolommen. Plaats vervolgens de inline-weergave in kolom 2 na de 'from', zodat je in werkelijkheid 3 kolommen hebt.
 
-## Spaces and Tabs
+## Spaties en Tabs
 
-How tempting they may seem, the use of tabs is not wise unless you work in a very constrained environment. Historically, the tab was something found on a typewriter to rapidly advance the wagon. But the spacing varied depending on the typewriter model and make. Some typewriters were flexible, some had hard settings.
+Hoe aanlokkelijk ze ook mogen lijken, het gebruik van tabs is niet verstandig tenzij je werkt in een erg beperkt omgeving. Historisch gezien is de tab iets dat kon worden teruggevonden op een typemachine lange halen te maken. Maar de spatiëring varieerde per model typemachine en per fabrikant. Sommige typemachines waren flexibel, sommigen hadden harde instellingen.
 
-As with the transformation from horse-drawn to automobiles, some historical elements remained for ease of transition and the same holds for the tab key. The tab key on some platforms introduces a horizontal movement equal to two normal spaces, some for four and others jump to specific horizontal locations. Such differences still hold.
+Zoals ook met de overgang van paard-getrokken tot auto's, sommige historische elementen zijn voor het gemak van de overgang behouden en datzelfde geld voor de tabtoets. Op sommige platformen staat de tabtoets voor een horizontale beweging van twee normale spaties, op andere voor vier en weer anderen springen naar specifieke horizontale plekken.
 
-Therefore: do not use tabs and indent by column or two spaces instead.
+
+Daarom: gebruik geen tabs en in plaats daarvan spring in per kolom of twee spaties. 
 
 ## Alias Naamgeving
 
-Although there are more possibilities to improve code quality by applying standards, the last one in this version of the document is alias naming convention. At some day, you will be creating your first join, bringing data together from multiple sets/tables into one list. At that moment, you have to rely on your mind to recognize what columns have originated from what table. The SQL engine nicely tries to find out whether there is a unique hit and use the corresponding table. But that is no guarantee for success; the next maintainer is of course less smart than you are (or less nerd) and some other maintainer might add a column to one of the tables involved in the join with an identical column name as now uniquely contained in only one table.
+Ondanks dat er meer mogelijkheden zijn om de kwaliteit van je code te verbeteren middels het toepassen van standaarden, de laatste in deze versie van dit document is alias naamgeving gebruik. Er komt een dag dat je je eerste join maakt, waarmee je data samenbrengt vanuit meerdere sets/tabellen in een lijst. Op dat moment moet je steunen op je geest om te herkennen welke kolommen nu uit welke tabel komen. De SQL engine probeert heel vriendelijk uit te zoeken of het een unieke overeenkomst is en de corresponderende tabel erbij te zoeken. Maar dat is geen garantie voor succes; de volgende die het moet onderhouden is natuurlijk minder slim dan jij (of niet zo'n nerd) en een andere die het moet gaan onderhouden zal misschien een kolom toevoegen aan een van de in de join gebruikte tabellen met een identieke kolomnaam die nu nog maar een keer voorkomt. 
 
-Therefore, you should always add aliases to columns when you use joins, such as `pjt.code` instead of `code`.
+Daarom zou je altijd aliassen moeten toevoegen aan kolommen wanneer je joins gebruikt zoals `pjt.code` of `code`.
 
-But how do you construct meaningful aliases? Aliases like 't', 'a' are unclear and using the full table name like in `ExactOnlineRest.Projects.Projects.code` makes your code harder to understand.
+Maar hoe contrueer je zinvolle aliassen? Aliassen zoals 't', 'a' zijn onduidelijk, en het gebruik van de volledige tabelnaam zoals `ExactOnlineRest.Projects.Projects.code` maakt het moeilijker je code te begrijpen.
 
-A practical way is to have the alias reflect the business contents of your data. Most SQL tables already directly stem from the original entities in the ERD like `Projects` or `TransactionLines`. To get a meaningful, concise and short alias use the following approach:
+Een praktische manier is om de alias de zakelijke inhoud van jouw data te laten reflecteren. De meeste SQL tabellen stammen al direct af van de originele entiteiten in de ERD, zoals `Projects` or `TransactionLines`. Om een zinvolle, beknopte en korte alias te verkijgen, gebruik de volgende aanpak:
 
-* Take the singular form of the table name (`Projects` becomes `Project` and `TransactionLines` becomes `TransactionLine`).
-* Use a space instead of camel case or a underscore to break up individual words (`Project` become `Project` and `TransactionLine` becomes `Transaction Line`).
-* When the result has two or more words: take the first character from the first word, the first character of the second word and the last character of the last word. So `Transaction Line` becomes `tle`.
-* When the result has two or more syllables: take the first character of the first syllable, the first character of the second syllable and the last character of the word. So `Project` becomes `pjt`.
-* When the result has three or more characters: take the first two characters and the last character. So `care` become `cae`.
-* When all else fails: panic and choose something yourself.
+* Neem de enkelvoudige vorm van de tabelnaam (`Projects` wordt `Project` en `TransactionLines` wordt `TransactionLine`).
+* Gebruik een spatie in plaats van camel case of een laag streepje om individuele woorden op te breken (`Project` wordt `Project` en `TransactionLine` wordt `Transaction Line`).
+* Wanneer het resultaat een of meer woorden heeft: neem de eerste letter van het eerste woord, de eerste letter van het tweede woord en de laatste letter van het laatste woord. Dus `Transaction Line` word `tle`.
+* Wanneer het resultaat twee of meer lettergrepen heeft: neem de eerste letter van de eerste lettergreep, de eerste letter van de tweede lettergreep en de laatste letter van het woord. Dus `Project` wordt `pjt`.
+* Wanneer het resultaat drie of meer letters heeft: neem de eerste twee letters en de laatste letter. Dus `care` wordt `cae`.
+* Wanneer Als al het andere mislukt: paniekeer en kies zelf iets.
 
-Using such aliases enables you and future maintainers to easily understand your SQL code and more easily detects bug and possible issues.
+Het gebruik van dergelijke aliassen zorgt ervoor dat jij en toekomstige onderhouders gemakkelijk de SQL code kunnen begrijpen en gemakkelijker fouten en mogelijke problemen kunnen detecteren. 
