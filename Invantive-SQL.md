@@ -1,3 +1,5 @@
+<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-80.png"
+ alt="SQL logo" title="SQL logo" align="right" width="80" height="80"/>
 Invantive SQL is een SQL-taal implementatie die gegevens verwerkt en eventueel bewerkt in:
 
 * cloud applicaties,
