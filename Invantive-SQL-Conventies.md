@@ -8,7 +8,7 @@ The approach chosen is often related to the vendor-specific functionality, such 
 
 But even on a vendor-specific platform, there are a number of rules of thumb that when applied dramatically improve the correctness and maintainability of SQL statements. We require these rules to have been applied on code before we accept cases on our SQL engine (unless it is of course a case where applying the rules works around a problem in our SQL engine).
 
-## Use Column Layout
+## Gebruik Kolomindeling
 
 Although screens have become wider and wider, using columns to lay-out your code makes it easier to spot bugs. The lay-out contains always at least two columns as in:
 
@@ -36,7 +36,7 @@ In expressions, always type a space after a comma, colon, semi-colon, question m
 
 Want to learn more about the impact of lay-out on worker productivity and risk management? Although old, my personal favorite is still: Ergonomics at Work by David J. Oborne due to it's accessibility, well-chosen samples and solid theoretical foundation. Available for a few dollars at Amazon.
 
-## Lower case where possible
+## Kleine letters waar mogelijk
 
 An essential part of well maintainable and analyzable code is the use of mixed or lower case characters as opposed to upper case character. What? Yes, it is an essential part. Thorough investigation on programmer productivity in maintenance and coding by parties such as IBM and Microsoft have shown this to have a major impact on these aspects and therefore quality and costs.
 
@@ -46,7 +46,7 @@ Therefore, do not use uppercase only unless you can justify the use.
 
 And even with mixed case, only apply it when you apply it consistently. For the same reasons as mentioned before, the human eye does not recognize easily "myBestMethod" and "mybestmethod" (or "my_best_method") as the same.
 
-## Comment Style
+## Commentaarstijl
 
 I typically use comment possibilities for two unrelated types of activities:
 
@@ -76,7 +76,7 @@ As with the transformation from horse-drawn to automobiles, some historical elem
 
 Therefore: do not use tabs and indent by column or two spaces instead.
 
-## Alias Naming Convention
+## Alias Naamgeving
 
 Although there are more possibilities to improve code quality by applying standards, the last one in this version of the document is alias naming convention. At some day, you will be creating your first join, bringing data together from multiple sets/tables into one list. At that moment, you have to rely on your mind to recognize what columns have originated from what table. The SQL engine nicely tries to find out whether there is a unique hit and use the corresponding table. But that is no guarantee for success; the next maintainer is of course less smart than you are (or less nerd) and some other maintainer might add a column to one of the tables involved in the join with an identical column name as now uniquely contained in only one table.
 
