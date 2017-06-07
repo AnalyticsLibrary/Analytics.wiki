@@ -19,7 +19,7 @@ Algemeen
 
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
 
-[Invantive-SQL](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive)
+[Invantive-SQL](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL)
 
 [LavaStorm](https://github.com/AnalyticsLibrary/Analytics/wiki/Lavastorm)
 
