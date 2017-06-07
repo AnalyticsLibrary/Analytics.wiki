@@ -30,17 +30,17 @@ But even on a vendor-specific platform, there are a number of rules of thumb tha
 
 Although screens have become wider and wider, using columns to lay-out your code makes it easier to spot bugs. The lay-out contains always at least two columns as in:
 
-`select EXPRESSION`
-`, EXPRESSION`
-`from TABLE`
-`where BOOLEAN`
-`and BOOLEAN`
-`and ( BOOLEAN`
-`or`
-`BOOLEAN`
-`)`
-`order`
-`by EXPRESSION`
+    select EXPRESSION
+    ,      EXPRESSION
+    from   TABLE
+    where  BOOLEAN
+    and    BOOLEAN
+    and    ( BOOLEAN
+             or
+             BOOLEAN
+           )
+    order
+    by     EXPRESSION
 
 The first column contains the keywords like 'select', 'from', 'update', etc. The width in characters is determined by the length of the most frequent keyword 'select' plus one character for the space. Some combined keywords like 'order by' are longer and therefore split across two lines.
 
@@ -79,10 +79,10 @@ Luckily enough SQL supports also the line-comment mode using '--'. Therefore it 
 
 In the two-column layout described above, you can of course still have an inline view in a from-clause, such as:
 
-`select EXPRESSSION`
-`from ( select EXPRESSION`
-`from TABLE`
-`)`
+    select EXPRESSSION
+    from   ( select EXPRESSION
+             from TABLE
+           )
 
 In these cases, just format the inline view also in two columns. After that, place the formatted inline view in column 2 after the 'from', effectively giving you three columns.
 
@@ -98,17 +98,17 @@ Therefore: do not use tabs and indent by column or two spaces instead.
 
 Although there are more possibilities to improve code quality by applying standards, the last one in this version of the document is alias naming convention. At some day, you will be creating your first join, bringing data together from multiple sets/tables into one list. At that moment, you have to rely on your mind to recognize what columns have originated from what table. The SQL engine nicely tries to find out whether there is a unique hit and use the corresponding table. But that is no guarantee for success; the next maintainer is of course less smart than you are (or less nerd) and some other maintainer might add a column to one of the tables involved in the join with an identical column name as now uniquely contained in only one table.
 
-Therefore, you should always add aliases to columns when you use joins, such as 'pjt.code' instead of 'code'.
+Therefore, you should always add aliases to columns when you use joins, such as `pjt.code` instead of `code`.
 
-But how do you construct meaningful aliases? Aliases like 't', 'a' are unclear and using the full table name like in 'ExactOnlineRest.Projects.Projects.code' makes your code harder to understand.
+But how do you construct meaningful aliases? Aliases like 't', 'a' are unclear and using the full table name like in `ExactOnlineRest.Projects.Projects.code` makes your code harder to understand.
 
-A practical way is to have the alias reflect the business contents of your data. Most SQL tables already directly stem from the original entities in the ERD like 'Projects' or 'TransactionLines'. To get a meaningful, concise and short alias use the following approach:
+A practical way is to have the alias reflect the business contents of your data. Most SQL tables already directly stem from the original entities in the ERD like `Projects` or `TransactionLines`. To get a meaningful, concise and short alias use the following approach:
 
-* Take the singular form of the table name ('Projects' becomes 'Project' and 'TransactionLines' becomes 'TransactionLine').
-* Use a space instead of camel case or a underscore to break up individual words ('Project' become 'Project' and 'TransactionLine' becomes 'Transaction Line').
-* When the result has two or more words: take the first character from the first word, the first character of the second word and the last character of the last word. So 'Transaction Line' becomes 'tle'.
-* When the result has two or more syllables: take the first character of the first syllable, the first character of the second syllable and the last character of the word. So 'Project' becomes 'pjt'.
-* When the result has three or more characters: take the first two characters and the last character. So 'care' become 'cae'.
+* Take the singular form of the table name (`Projects` becomes `Project` and `TransactionLines` becomes `TransactionLine`).
+* Use a space instead of camel case or a underscore to break up individual words (`Project` become `Project` and `TransactionLine` becomes `Transaction Line`).
+* When the result has two or more words: take the first character from the first word, the first character of the second word and the last character of the last word. So `Transaction Line` becomes `tle`.
+* When the result has two or more syllables: take the first character of the first syllable, the first character of the second syllable and the last character of the word. So `Project` becomes `pjt`.
+* When the result has three or more characters: take the first two characters and the last character. So `care` become `cae`.
 * When all else fails: panic and choose something yourself.
 
 Using such aliases enables you and future maintainers to easily understand your SQL code and more easily detects bug and possible issues.
