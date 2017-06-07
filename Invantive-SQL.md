@@ -10,4 +10,4 @@ Invantive SQL maakt het mogelijk om bijvoorbeeld:
 * boekhouding in Exact Online of Salesforce (Sage Live) te combineren met de cijfers uit de Unit4 salarisadministratie in XAS,
 * boekingen te maken in een cloudboekhouding o.b.v. XAS of XAA subadministratiebestanden.
 
-De producten zijn te verdelen in gratis, betaalde en 30-dagenproefversies. Downloads zijn te vinden op [Invantive Apps voor XML Auditfiles website](https://www.invantive-apps-voor-xml-auditfiles.nl). [Superuser.com](https://superuser.com) is de plek waar je gebruiksvragen kunt stellen, terwijl taalinhoudelijke vragen gesteld kunnen worden op [Stackoverflow](https://stackoverflow.com).
+De producten zijn te verdelen in gratis, betaalde en 30-dagenproefversies. Downloads zijn te vinden op [Invantive Apps voor XML Auditfiles website](https://www.invantive-apps-voor-xml-auditfiles.nl). [Superuser.com](https://superuser.com/questions/tagged/invantive-sql) is de plek waar je gebruiksvragen kunt stellen, terwijl taalinhoudelijke vragen gesteld kunnen worden op [Stackoverflow](https://stackoverflow.com/questions/tagged/invantive-sql).
