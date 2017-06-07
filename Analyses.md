@@ -6,8 +6,9 @@ In deze sectie van de Wiki zijn de functionele beschrijvingen van analyses opgen
 
 |Domein                                          |
 |:-----------------------------------------------|
-|[Verkennende analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/Verkennende-analyses)|
-|[Financiering en werkkapitaal](https://github.com/AnalyticsLibrary/Analytics/wiki/Financiering-en-werkkapitaal)|
-|[Salaris en loonbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Salaris-en-loonbelasting)|
-|[Omzetbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Omzetbelasting)|
+|[A: Verkennende analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/Verkennende-analyses)|
+|[B: Basishygiene](https://github.com/AnalyticsLibrary/Analytics/wiki/Verkennende-analyses)|
+|[C: Financiering en werkkapitaal](https://github.com/AnalyticsLibrary/Analytics/wiki/Financiering-en-werkkapitaal)|
+|[G: Salaris en loonbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Salaris-en-loonbelasting)|
+|[H: Omzetbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Omzetbelasting)|
 |...                                             |
