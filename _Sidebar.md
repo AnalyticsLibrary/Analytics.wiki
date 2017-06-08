@@ -21,6 +21,7 @@ Algemeen
 
 [Invantive-SQL](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL)
 * [Algemeen](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL)
+* [Configuratie](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL-Configuratie)
 * [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL-Conventies)
 
 [LavaStorm](https://github.com/AnalyticsLibrary/Analytics/wiki/Lavastorm)
