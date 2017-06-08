@@ -1,0 +1,22 @@
+Om Invantive SQL te gebruiken met de voorbeeldbestanden kun je de volgende stappen doorlopen:
+
+- Maak een map met daarin alle auditfiles die je wilt gebruiken.
+- Installeer een product met Invantive SQL, bijvoorbeeld [Invantive Control for Excel](http://download.invantive.com).
+- Start Excel of de applicatie waar het product bij hoort.
+- Bij de eerste start worden een aantal standaard platformen als database opgevoerd.
+- Vouw de map "Divers" of "Various" open:
+[plaatje]
+- Kies het gewenste XML auditfile formaat bij (1), voer de naam van de map(pen) in bij (2), kies de bestandsextensie indien afwijkend (3) en druk op 'Aanmelden' (4):
+[plaatje]
+- In Excel kies je bij het lint 'Modeller' voor Invantive Query Tool:
+[plaatje]
+- Kopieer en plak de query:
+[plaatje]
+- Voer de query uit met CTRL+enter:
+[plaatje]
+- De resultaten kun je onderaan nog groeperen, filteren, totaliseren, etc:
+[plaatje]
+
+Als je met meer dan 1 platform tegelijk wilt werken, bijvoorbeeld een combinatie van XAS plus XAA plus Salesforce, dan dien je met de hand het bestand `settings.xml` in je `Invantive` map onder `c:\users\AANMELDCODE` aan te passen. Dit is wat bewerkelijker. Voor bijvoorbeeld de combinatie XAA en Exact Online gebruik je:
+
+tekst
