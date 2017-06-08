@@ -8,4 +8,4 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens wordt een matrix (crosstabulate) opgebouwd met op één as de grootboekrekeningen (`accID`), omschrijvingen (`accDesc`) en eventueel de bijbehorende RGS-code (`leadReference`). De andere as toont de dagboeken (`jrnID`). In de matrix wordt de som van de geboekte bedragen opgenomen (`amnt` eventueel gecombineerd met `amntTp` om het juiste teken te bepalen.|
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A002.bat)
