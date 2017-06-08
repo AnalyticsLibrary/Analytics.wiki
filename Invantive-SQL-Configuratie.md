@@ -9,7 +9,7 @@ Om Invantive SQL te gebruiken met de voorbeeldbestanden kun je de volgende stapp
 - Kies het gewenste XML auditfile formaat bij (1), voer de naam van de map(pen) in bij (2), kies de bestandsextensie indien afwijkend (3) en druk op 'Aanmelden' (4):
 ![Stappen aanmelden](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-choose-database.png?raw=true)
 - In Excel kies je bij het lint 'Modeller' voor Invantive Query Tool:
-[plaatje]
+![Open Query Tool](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-open-query-tool.png?raw=true)
 - Kopieer en plak de query:
 [plaatje]
 - Voer de query uit met CTRL+enter:
