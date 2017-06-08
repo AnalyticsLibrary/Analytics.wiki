@@ -9,3 +9,4 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
 |Verwijzingen|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|
+|            |[Invantive SQL](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|
