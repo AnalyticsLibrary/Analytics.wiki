@@ -4,11 +4,11 @@ Invantive SQL is een SQL-taal implementatie die gegevens verwerkt en eventueel b
 
 * cloud applicaties,
 * traditionele databases, 
-* bestandsgeorienteerde formaten.
+* bestandsgeori&euml;nteerde formaten.
 
 Invantive SQL maakt het mogelijk om bijvoorbeeld:
 
-* meerdere XAF auditfiles te combineren van 3 winkelfilialen te combineren met de kassabestanden in XAA formaat,
+* meerdere XAF auditfiles van 3 winkelfilialen te combineren met de kassabestanden in XAA formaat,
 * boekhouding in Exact Online of Salesforce (Sage Live) te combineren met de cijfers uit de Unit4 salarisadministratie in XAS,
 * boekingen te maken in een cloudboekhouding o.b.v. XAS of XAA subadministratiebestanden.
 
