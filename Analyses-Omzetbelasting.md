@@ -1,8 +1,8 @@
 <img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/RDA_img.png"
  alt="rda logo" title="logo" align="right" width="80"/>
-##Functionele beschrijvingen - `domein BTW`
+##F unctionele beschrijvingen - `domein BTW`
 
-Analyses in het BTW domein hebben als doel het ondersteunen van aansluitingen, identificeren van mogelijke fouten, risco's of onjuistheden in de wijze waarop de BTW in de administratie is geregistreerd en wordt aangegeven.
+Analyses in het BTW domein hebben als doel het ondersteunen van aansluitingen, identificeren van mogelijke fouten, risico's of onjuistheden in de wijze waarop de BTW in de administratie is geregistreerd en wordt aangegeven.
 
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
