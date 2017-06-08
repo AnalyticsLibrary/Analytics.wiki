@@ -11,11 +11,10 @@ Om Invantive SQL te gebruiken met de voorbeeldbestanden kun je de volgende stapp
 - In Excel kies je bij het lint 'Modeller' voor Invantive Query Tool:
 ![Open Query Tool](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-open-query-tool.png?raw=true)
 - Kopieer en plak de query:
-[plaatje]
-- Voer de query uit met CTRL+enter:
-[plaatje]
+![Query](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-copy-query.png?raw=true)
+- Voer de query uit met CTRL+enter.
 - De resultaten kun je onderaan nog groeperen, filteren, totaliseren, etc:
-[plaatje]
+![Filteren](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/invantive-sql-filter-outcome.png?raw=true)
 
 Als je met meer dan 1 platform tegelijk wilt werken, bijvoorbeeld een combinatie van XAS plus XAA plus Salesforce, dan dien je met de hand het bestand `settings.xml` in je `Invantive` map onder `c:\users\AANMELDCODE` aan te passen. Dit is wat bewerkelijker. Voor bijvoorbeeld de combinatie XAA en Exact Online gebruik je:
 
