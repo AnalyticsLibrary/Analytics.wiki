@@ -78,7 +78,7 @@ Daarom: gebruik geen TABs en spring in plaats daarvan per kolom in of met telken
 
 ## Alias Naamgeving
 
-Een andere mogelijkheid om de kwaliteit van je SQL-code te verbeteren is het juist benoemen van aliasen. Er komt een dag dat je je eerste join maakt, waarmee je data samenbrengt vanuit meerdere sets/tabellen in een lijst. Op dat moment moet je steunen op je geest om te herkennen welke kolommen nu uit welke tabel komen. De Invantive SQL-engine probeert uit te zoeken of het een unieke overeenkomst is en zo de corresponderende tabel erbij te zoeken. Maar dat is geen garantie voor succes; de volgende die het moet onderhouden is natuurlijk minder slim dan jij (of niet zo'n nerd) en je opvolger zal misschien een kolom toevoegen aan een van de in de join gebruikte tabellen met een identieke kolomnaam die tot dusver nog uniek was. 
+Een andere mogelijkheid om de kwaliteit van je SQL-code te verbeteren is het juist benoemen van aliassen. Er komt een dag dat je je eerste join maakt, waarmee je data samenbrengt vanuit meerdere sets/tabellen in een lijst. Op dat moment moet je steunen op je geest om te herkennen welke kolommen nu uit welke tabel komen. De Invantive SQL-engine probeert uit te zoeken of het een unieke overeenkomst is en zo de corresponderende tabel erbij te zoeken. Maar dat is geen garantie voor succes; de volgende die het moet onderhouden is natuurlijk minder slim dan jij (of niet zo'n nerd) en je opvolger zal misschien een kolom toevoegen aan een van de in de join gebruikte tabellen met een identieke kolomnaam die tot dusver nog uniek was. 
 
 Daarom zou je altijd aliassen moeten toevoegen aan kolommen wanneer je joins gebruikt zoals `pjt.code` in plaats van `code`.
 
