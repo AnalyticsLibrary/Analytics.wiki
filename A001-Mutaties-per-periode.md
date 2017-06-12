@@ -8,8 +8,6 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens dient de data in een matrix te worden getoond met op de verticale as het veld `accID` en `accDesc`  en op de horizontale as de periodes (`periodNumber`) eventueel gecombineerd met het boekjaar. In de matrix wordt de som van de bedragen uit het veld `trLine_amnt` getoond. Hierbij dient voor de balansrekeningen dus telkens het cumulatieve bedrag van de mutaties per periode te worden getoond om ook daadwerkelijk de balanspost te tonen (uiteraard dient ook de beginbalans onderdeel te zijn van de transacties om tot de juiste balansposten te komen).|
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
-
-|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|RGS|
-|[Invantive SQL](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|
-|[E2A](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|RGS|
-|[E2A](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)||
+|Verwijzing|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|
+||[Invantive SQL](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|
+||[E2A](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|||[E2A](https://raw.githubusercontent.com/AnalyticsLibrary/Analytics/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql)|
