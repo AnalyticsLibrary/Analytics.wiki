@@ -8,11 +8,14 @@ De AAR is bijzonder geschikt om als grootboek analyse programma ondersteuning te
 
 Voor een aantal analyses is de toepassing van RGS gewenst. Bijvoorbeeld voor analyses van debiteuren, crediteuren personeelskosten, liquide middelen, voorraad, inkopen , vaste activa, Omzet, Kas,  btw rekeningen.
 De AAR detecteert zelf of de RGS codering aanwezig is. Als de RGS codering niet in de Auditfile is opgenomen kan door middel van zelf in te geven administratiefilters en selecties toch de gewenste analyse worden gemaakt.
+
 Met de Full Analyser &  Reporter (FAR) kunnen ook andere bestandsbronnen dan de auditfiles worden ingelezen, geconverteerd,  geanalyseerd en scripts worden gemaakt en aangepast. De FAR biedt een uitgebreide set aan functies om in de volle breedte van data analyse ondersteuning te bieden.
 Om kennis te maken met het programma kunt u hier een gratis demonstratieversie ophalen die volledig functioneel is. Voor vragen kunt u mailen naar info@itriskcontrol.nl
 
 Tot slot
+
 Door de participatie in AnalyticsLibrary dragen wij graag bij aan het initiatief om kennis te delen en de toepassing van data analyse te bevorderen.
+
 Wij wensen u veel succes
 Easy2Analyse
 
