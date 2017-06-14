@@ -16,6 +16,7 @@ Algemeen
 * [Import](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Import)
 
 [Easy2Analyse](https://github.com/AnalyticsLibrary/Analytics/wiki/Easy2Analyse)
+[Algemeen](https://github.com/AnalyticsLibrary/Analytics/wiki/Algemeen-E2A)
 
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
 
