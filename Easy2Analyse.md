@@ -2,7 +2,7 @@
  alt="rda logo" title="logo" align="right" width="150" />
 
 Easy2Analyse biedt krachtige tools voor het analyseren van data. 
-Met de Auditfiles Analyser & Reporter (AAR)  kunt u alle bekende auditfile formaten zoals financieel, afrekensystemen, salaris en rittenregistratie openen. De nieuwste ontwikkelingen ten aanzien van het auditfile financieel worden door Easy2Analyse op de voet gevolgd
+Met de Auditfiles Analyser & Reporter (AAR)  kunt u alle bekende auditfile formaten zoals financieel, afrekensystemen, salaris en rittenregistratie openen en analyseren. De nieuwste ontwikkelingen ten aanzien van het auditfile financieel worden door Easy2Analyse op de voet gevolgd
 
 De AAR is bijzonder geschikt om als grootboek analyse programma ondersteuning te bieden bij de interne en externe administratieve controle. De analyses die hier in de Analytics Library worden beschreven maken deel uit van de AAR en zijn gebaseerd op de Auditfile Financieel. Alle versies van de Auditfile Financieel worden ondersteund. Daarnaast kan met de AAR op basis van de auditfile een jaarrekening worden opgesteld,
 
@@ -13,7 +13,6 @@ Met de Full Analyser &  Reporter (FAR) kunnen ook andere bestandsbronnen dan de 
 Om kennis te maken met het programma kunt u hier een gratis demonstratieversie ophalen die volledig functioneel is. Voor vragen kunt u mailen naar info@itriskcontrol.nl
 
 Tot slot
-
 Door de participatie in AnalyticsLibrary dragen wij graag bij aan het initiatief om kennis te delen en de toepassing van data analyse te bevorderen.
 
 Wij wensen u veel succes
