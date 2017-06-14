@@ -17,6 +17,7 @@ Algemeen
 
 [Easy2Analyse](https://github.com/AnalyticsLibrary/Analytics/wiki/Easy2Analyse)
 * [Algemeen](https://github.com/AnalyticsLibrary/Analytics/wiki/Algemeen-E2A)
+* [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/Easy2Analyse-Conventies
 
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
 
