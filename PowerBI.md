@@ -13,14 +13,20 @@ Voer de volgende stappen uit:
 - Installeer de Invantive Bridge Power BI connectoren; hiermee voeg je een gebruikersschil toe aan de drivers.
 - Start Power BI.
 - Kies "Get data" (1).
+
 ![Kies "Get data"](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/power-bi-stap-1.png?raw=true)
+
 - Vul bij het filter "xml audit" in (2).
 - Kies de juiste versie (3).
+
 ![Kies "Get data"](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/power-bi-stap-2.png?raw=true)
+
 - Kies "Connect".
 - Kies de tabellen zoals "GeneralLedgerAccounts" door een vinkje te zetten (4).
 - Laad de gegevens in Power BI (5).
+
 ![Kies "Get data"](https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/power-bi-stap-3.png?raw=true)
+
 - Voeg eventueel natuurlijke sleutels toe om in een kolom een uniek veld te hebben, bijvoorbeeld `NK = GeneralLedgerAccounts[INTERFACE_URL] & "." & GeneralLedgerAccounts[ACCID]` (Power BI ondersteunt nog geen relaties op meerdere kolommen).
 - Breng eventuele relaties aan.
 - Verwijder eventueel kolommen die op basis van relaties opgehaald kunnen worden.
