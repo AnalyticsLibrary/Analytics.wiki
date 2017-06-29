@@ -9,5 +9,5 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
 |Verwijzing|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|
-||[Invantive SQL](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql) ([Plaatje](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.png) [Excel](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.xlsx))|
+||[Invantive SQL](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql) ([Plaatje](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.png), [Excel](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.xlsx))|
 ||[Power BI](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_POWER_BI/A001.pbix) ([Plaatje](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_POWER_BI/A001.png))|
