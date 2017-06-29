@@ -18,5 +18,6 @@ Voer de volgende stappen uit:
 - Kies "Connect".
 - Kies de tabellen zoals "GeneralLedgerAccounts" door een vinkje te zetten (4).
 - Laad de gegevens in Power BI (5).
+- Voeg eventueel natuurlijke sleutels toe om in een kolom een uniek veld te hebben, bijvoorbeeld `NK = GeneralLedgerAccounts[INTERFACE_URL] & "." & GeneralLedgerAccounts[ACCID]` (Power BI ondersteunt nog geen relaties op meerdere kolommen).
 - Breng eventuele relaties aan.
 - Bouw rapport.
