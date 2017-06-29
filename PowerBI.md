@@ -20,4 +20,5 @@ Voer de volgende stappen uit:
 - Laad de gegevens in Power BI (5).
 - Voeg eventueel natuurlijke sleutels toe om in een kolom een uniek veld te hebben, bijvoorbeeld `NK = GeneralLedgerAccounts[INTERFACE_URL] & "." & GeneralLedgerAccounts[ACCID]` (Power BI ondersteunt nog geen relaties op meerdere kolommen).
 - Breng eventuele relaties aan.
-- Bouw rapport.
+- Verwijder eventueel kolommen die op basis van relaties opgehaald kunnen worden.
+- Bouw rapport/analyse.
