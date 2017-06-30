@@ -8,4 +8,5 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `customersSuppliers` aan elkaar gekoppeld worden op basis van de sleutel `custSupID`(relatienummer). De analyse gaat vervolgens uit van de factuurwaarde geboekt op debiteuren (op basis van RGS label: `leadReference` = BVorDebHad voor debiteuren) waarvan de BTW wordt afgetrokken (waarde van het veld `vatAmnt`). De waarde van dit BTW veld wordt per afnemer getotaliseerd en naast het netto bedrag gepresenteerd. Vervolgens wordt het BTW percentage over de totale verkoop toegevoegd.|
 |Gebruikte data|XAF: `header`, `transactions`, `customersSuppliers`|
 |Randvoorwaarden|geen|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen||
+||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_H003.txt)|
