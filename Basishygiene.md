@@ -8,7 +8,7 @@ Analyses in de categorie basishygi&euml;ne hebben als doel om generieke controle
 |:---------|:----------------------------------------------------------------------------------------------|
 |[B001](https://github.com/AnalyticsLibrary/Analytics/wiki/B001-Terug-gedraaide-en-dubbele-boekingen)|Teruggedraaide en dubbele boekingen|
 |[B002](https://github.com/AnalyticsLibrary/Analytics/wiki/B002-Journaalposten-met-niet-standaard-waarde)|Journaalposten met niet standaard waarde|
-|[B003](https://github.com/AnalyticsLibrary/Analytics/wiki/B003-Afwijkende-boekingen-op-debiteuren-of-crediteuren|
+|[B003](https://github.com/AnalyticsLibrary/Analytics/wiki/B003-Afwijkende-boekingen-op-debiteuren-of-crediteuren)|Afwijkende boekingen op debiteuren of crediteuren|
 |[B004](https://github.com/AnalyticsLibrary/Analytics/wiki/B004-Controle-negatieve-kas)|Controle negatieve kas|
 |[B005](https://github.com/AnalyticsLibrary/Analytics/wiki/B005-Controle-ongebruikelijke-contante-trx)|Controle ongebruikelijke kastransacties|
 |[B006](https://github.com/AnalyticsLibrary/Analytics/wiki/B006-Credit-notas-verkopen)|Overzicht creditnota's verkopen|
