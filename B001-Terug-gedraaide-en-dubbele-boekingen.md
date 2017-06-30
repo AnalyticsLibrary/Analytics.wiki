@@ -9,4 +9,5 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|Geen|
 |Overige opmerkingen|De analyse ziet op boekingsregels - een alternatief kan zijn om te kijken naar hele boekingen. In dat geval dient per boeking een controletotaal opgebouwd te worden bijvoorbeeld van de som van de gebruikte rekeningnummers (`accID`) en absolute bedragen (`amnt`).|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen||
+||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_B001.txt)|
