@@ -9,4 +9,5 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|RGS|
 |Overige opmerkingen|De waardes van het veld `jrnTp` kunnen per systeem verschillen. Zorg dat het script aangepast is aan de waardes die in het betreffende audit file worden gebruikt.|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen||
+||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_B006.txt)|
