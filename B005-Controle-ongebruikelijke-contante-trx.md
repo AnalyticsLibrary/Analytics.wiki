@@ -9,4 +9,5 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|RGS|
 |Overige opmerkingen||
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen||
+||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_B005.txt)|
