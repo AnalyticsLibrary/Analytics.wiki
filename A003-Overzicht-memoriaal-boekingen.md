@@ -8,4 +8,5 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens worden alle transacties van de memoriaal-dagboeken gefilterd uit de tabel `transactions`. Omdat dit meerdere dagboeken kunnen zijn, genereert de analyse eerst een overzicht van gebruikte dagboeken (`jrnID` en `desc`) zodat bepaald kan worden wat de relevante dagboeken zijn. De analyse bestaat derhalve uit twee stappen. De tweede stap wordt pas uitgevoerd op het moment dat bekend is welke dagboeken moeten worden onderzocht.|
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen||
+||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A003.txt)|
