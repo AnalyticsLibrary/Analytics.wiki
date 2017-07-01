@@ -4,13 +4,13 @@ Power BI is een hulpmiddel om gegevens te verzamelen, hier rapporten op samen te
 
 Voor XML Auditfiles zijn er aanvullende connectoren te koop (momenteel alleen nog van Invantive), maar je schijnt ook XML bestanden zelf te kunnen opknippen op basis van XSD (voorbeeld gezocht).
 
-## Configuratie
+## Configuratie met Invantive Bridge
 
 Voer de volgende stappen uit:
 
 - Zorg er voor dat je Power BI Desktop versie van mei 2017 of nieuwer gebruikt.
-- Installeer de Invantive Bridge ADO.NET provider; hiermee installeer je drivers die ook op XML Auditfiles werken.
-- Installeer de Invantive Bridge Power BI connectoren; hiermee voeg je een gebruikersschil toe aan de drivers.
+- Installeer de [Invantive Bridge ADO.NET provider](http://download.invantive.com/release/msi/Invantive%20Bridge-current.msi); hiermee installeer je drivers die ook op XML Auditfiles werken.
+- Installeer de [Invantive Bridge Power BI connectoren](http://download.invantive.com/release/msi/Invantive%20Bridge%20Connectors%20for%20Power%20BI-current.msi); hiermee voeg je een gebruikersschil toe aan de drivers.
 - Start Power BI.
 - Kies "Get data" (1).
 
