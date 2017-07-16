@@ -8,6 +8,5 @@
 |Functionele beschrijving|Om relaties met namen te kunnen tonen, moeten eerst de tabellen `transactions` en `customersSuppliers` aan elkaar gekoppeld worden op basis van de sleutel `custSupID`(relatienummer). De analyse gaat vervolgens uit van de factuurwaarde geboekt op debiteuren of crediteuren (op basis van RGS label: `leadReference` = BVorDebHad voor debiteuren, BSchCreHac voor crediteuren) waarvan de BTW wordt afgetrokken (waarde van het veld `vatAmnt`). Output bestaat uit een overzicht van relaties met totaal factuurwaarde, aantal facturen, aantal credit nota's en gemiddelde factuurwaardes.|
 |Gebruikte data|XAF: `header`, `transactions`, `customersSuppliers`, `generalLedeger`|
 |Randvoorwaarden|geen|
-|Verwijzingen|nog aan te vullen|
-||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A004.txt)|
+|Verwijzingen|[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A004.txt)|
 ||[Power BI](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B4_PowerBI/AnalyticsLibrary%20A001%20tm%20A005%20-%20V1%2020170630%20-%20met%20test%20audtfiles.pbix)|
