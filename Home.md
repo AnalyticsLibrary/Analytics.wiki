@@ -21,8 +21,7 @@ Hierbij wordt uit gegaan van een aantal veronderstellingen:
 
 Als je op zoek bent naar _data science-achtige_ moeilijke dingen - die zul je hier niet vinden. Alhoewel uitermate spannend, zijn die in het domein waar dit project zich op richt op dit moment nog niet heel vaak zinvol. Verwacht dan ook geen zaken zoals text analytics, statistische modellen of complexe algoritmes. Dat neemt niet weg dat er op GitHub vast heel veel goeie (en moeilijke) Python en R projecten te vinden zijn die dat wel in zich hebben en waar je je tanden op stuk kunt bijten. 
 
-### Status maart 2017
+### Status juli 2017
 
-Het open source project is opgezet en de eerste functionele beschrijvingen zijn beschikbaar.  
-
+Dit project is in maart 2017 opgestart. In de afgelopen vier maanden is gewerkt aan de structuur van het project maar ook de inhoud. Ongeveer 30 analyses zijn functioneel beschreven. Belangrijker nog: inmiddels zijn uitwerkingen van deze analyses ontvangen voor vier verschillende analyse-oplossingen (ACL, Easy2Analyse, PowerBI en SQL). Meer zit in de pijplijn maar het kan altijd beter. Als je denkt dat dit project voor jou nuttig kan zijn of andersom, neem dan contact op via info (at) analyticslibarary.nl en schrijf je in voor de nieuwsbrief (via www.analyticslibrary.nl). Alle hulp is welkom!
 
