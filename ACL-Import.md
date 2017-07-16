@@ -19,12 +19,12 @@ Hieronder volgt toelichting op de bestanden die in import [directory](https://gi
 
 | Naam          							| Doelstelling                      |
 | ----------------------------------------- | ------------------------------------------------------------------------ |
-| [import_list.bat](https://github.com/JorisJoppe/RDA/blob/master/B_SCRIPTS/B1_ACL/B1_ACL_IMPORT/import_list.bat)| Dit script bepaalt hoeveel XAF bestanden in de werk director voorkomen en zal per XAF de import routine opstarten met script import_header.bat|
-| import_header.bat| Dit script leest de header van het auditfile in om te bepalen wat het bronsysteem is en welk daadwerkelijk importscript opgestart moet worden.|
-| import_"naam_versie_bron".bat| Dit is het daadwerkelijke importscript (hiervan zijn dus meerdere versies)| 
-| wsp_"naam_versie_tabel".wsp| Dit zijn een workspaces per tabel waarin de als `CHARACTER` geïmporteerde velden worden omgezet naar de formaten en namen zoals gedefiniëerd in de auditfile standaard. Workspaces dienen beschikbaar te zijn voor alle in de XAF opgenomen tabellen. |
-|wsp_master_"tabel".wsp| De bestand in de folder `wsp_master` kunnen bij het opstellen van andere workspaces gebruikt worden als basis.|
+| [ACL_IMP_LIST.bat](https://github.com/JorisJoppe/RDA/blob/master/B_SCRIPTS/B1_ACL/B1_ACL_IMPORT/import_list.bat)| Dit script bepaalt hoeveel XAF bestanden in de werk director voorkomen en zal per XAF de import routine opstarten met script import_header.bat|
+| ACL_IMP_HEADER.bat| Dit script leest de header van het auditfile in om te bepalen wat het bronsysteem is en welk daadwerkelijk importscript opgestart moet worden.|
+| ACL_IMP_%naam van bron%.bat| Dit is het daadwerkelijke importscript (hiervan zijn dus meerdere versies)| 
 
-De scripts `import_list.bat`, `import_header.bat`, `import_"naam_versie_bron".bat` en de bijbehorende `wsp_"naam_versie_bron".wsp` verwijzen (in die volgorde) naar elkaar. Dit resulteert er in dat als het script `import_list.bat` wordt opgestart, het eind resultaat is dat alle beschikbare auditfiles zijn ingelezen, geharmoniseerd en ge-append (per in de xml opgenomen audit file). 
+De scripts `ACL_IMP_LIST.bat`, `ACL_IMP_HEADER.bat`, `ACL_IMP_%naam van bron%.bat` verwijzen naar elkaar. Dit resulteert er in dat als het script `import_list.bat` wordt opgestart, het eind resultaat is dat alle beschikbare auditfiles zijn ingelezen, geharmoniseerd en ge-append (per in de xml opgenomen audit file). 
+
+Op dit moment is alleen voor de XAF-standaard het import script opgenomen. In de ideale wereld, is de XAF standaard ook echt een standaard en kun je alle auditfiles met dit script inlezen. De praktijk zal echter weerbarstiger zijn en er zullen dan ook waarschijnlijk per pakket import-scripts moeten worden gemaakt.
 
 Voorgaande structuur geldt vooralsnog voor de XAF en kan worden uitgebreid voor andere type gestandaardiseerde datasets (zoals auditfile salaris e.d.).
