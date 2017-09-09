@@ -10,6 +10,8 @@
 |Randvoorwaarden|geen|
 |Verwijzingen|[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A005.txt)|
 ||[Power BI](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B4_PowerBI/AnalyticsLibrary%20A001%20tm%20A005%20-%20V1%2020170630%20-%20met%20test%20audtfiles.pbix)|
+||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/A005.txt)|
+
 
 Voorbeelden van kwaliteitsindicatoren op masterdata zijn:
 * validatie van IBAN (landcode, 11-proef, bestaande BIC code)
