@@ -9,3 +9,4 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|RGS, [linkroles-bestand waarin relatie tussen RGS en taxonomie wordt gelegd.](http://www.nltaxonomie.nl/rgs/10.0/report/rgs/linkroles/rgs-mapping_ob-aangifte-2016.xml)|
 |Verwijzingen|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/H004.bat)|
+||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/H004.txt)|
