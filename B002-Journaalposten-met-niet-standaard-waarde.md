@@ -9,7 +9,7 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|RGS|
 |Overige opmerkingen||
-|Verwijzingen|nog aan te vullen|
+|Verwijzingen|[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/B002.txt)|
 
 Op basis van RGS versie 1.1 (eerste vier tekens van het `leadReference`) gelden de volgende default waardes
 
