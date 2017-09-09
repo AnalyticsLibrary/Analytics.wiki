@@ -9,6 +9,7 @@
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|RGS|
 |Verwijzingen|nog aan te vullen|
+||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/C001.txt)|
 
 Definities van ratio's voor deze analyse:
 
