@@ -11,3 +11,4 @@
 |Overige opmerkingen|In auditfiles is de transactiedatum (`trDt`) opgenomen. Dit is niet persé ook de datum waarop de boeking is geregisteerd en valt soms per definitie binnen de periode waarin de transactie is verwerkt. In dat geval zal de output van de analyse logischerwijs leeg zijn.|
 |Verwijzingen||
 ||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_B010.txt)|
+||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/B010.txt)|
