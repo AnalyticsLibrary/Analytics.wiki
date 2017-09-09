@@ -8,7 +8,8 @@
 |Functionele beschrijving|Om grootboekrekeningen met omschrijving te kunnen tonen, moeten eerst de tabellen `transactions` en `generalLedger` aan elkaar gekoppeld worden op basis van de sleutel `accID` (rekeningnummer). Vervolgens dient de data in een matrix te worden getoond met op de verticale as het veld `accID` en `accDesc`  en op de horizontale as de periodes (`periodNumber`) eventueel gecombineerd met het boekjaar. In de matrix wordt de som van de bedragen uit het veld `trLine_amnt` getoond. Hierbij dient voor de balansrekeningen dus telkens het cumulatieve bedrag van de mutaties per periode te worden getoond om ook daadwerkelijk de balanspost te tonen (uiteraard dient ook de beginbalans onderdeel te zijn van de transacties om tot de juiste balansposten te komen).|
 |Gebruikte data|XAF: `header`, `transactions`, `generalLedeger`|
 |Randvoorwaarden|geen|
-|Verwijzing|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.bat)|
+|Verwijzing|[ACL script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B1_ACL/A001.aclscript)|
 ||[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A001.txt)|
 ||[Invantive SQL](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.sql) ([Plaatje](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.png), [Excel](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B2_INVANTIVE_SQL/A001.xlsx))|
 ||[Power BI](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B4_PowerBI/AnalyticsLibrary%20A001%20tm%20A005%20-%20V1%2020170630%20-%20met%20test%20audtfiles.pbix) ([Plaatje](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_POWER_BI/A001.png))|
+||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/A001.txt)|
