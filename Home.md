@@ -45,6 +45,10 @@ Dan ben je waarschijnlijk zeer waardevol in uitdenken van analyses die nuttig zi
 * Daar hebben we een template voor gemaakt die je kunt hanteren (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/A004-Inzicht-in-inkopen-verkopen-per-relatie)). Je mag dit ook in bijvoorbeeld Word documenteren, als de structuur maar gevolgd wordt. Dit kan dan later online gezet worden.
 * Overigens is het dan wel handig om geen dingen uit te denken die we al gedocumenteerd heb. Je krijgt daar een goed beeld van via de [overzichtspagina](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses) 
 
+### Referentiegrootboekschema
+
+Adoptie van RGS groeit maar is nog zeker niet optimaal. Als je een auditfile tegen komt zonder RGS, is er vast een handige manier om de RGS-labeling toe te voegen. Zeker als je dit met machine learning zou kunnen doen. Met analys.io heb ik, `Joris Joppe` ervaring met RGS labeling dus schiet me aan als je hiermee aan de slag zou willen. 
+
 ### Resources
 
 Ontwikkelen werkt het beste als je ook iets hebt om mee te werken. 
