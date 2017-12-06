@@ -33,11 +33,20 @@ Zullen naar verwachting niet breed vertegenwoordigd zijn. De goede mensen van FA
 
 ### R, Python, SQL en andere `obscure` talen
 
+Er is een beginnetje gemaakt voor SQL door de goede mensen van `invantive` die ook aanwezig zullen zijn. Ik snap het niet maar zij wel dus haak aan als het je interesse heeft. Voor de rest: doe je ding maar hou er rekening mee dat dingen bij voorkeur met andere gedeeld worden. Als je dus iets gaat uitwerken voor Lotus-1-2-3, dan is dat geweldig maar ben je waarschijnlijk de enige die het ooit gaat gebruiken. In dat geval is open source vrij zinloos.
 
+### Salarissen jouw ding?
 
+Er is ook nog zoiets als het auditfile salarissen (XAS). WE denken dat er qua controle en advies veel waarde in zit dus zeker ook iets om op te nemen in de library. `Erik van Strien` en `Belinda Dewnarain` gaan zich hier op focussen dus haak bij hen aan als je hier een bijdrage aan wil leveren.
 
 ### Kan je niks maar heb je verstand van accountancy
 
-Dan ben je waarschijnlijk zeer waardevol in het uitdenken van analyses die nuttig zijn voor de fiscale, controle of samenstelpraktijk. Dat moet leiden tot een functioneel ontwerp dat duidelijk genoeg is voor een data-analist om uit te werken. De simpele opmerking 'validatie van BTW nummers' als idee volstaat niet. Je zult dan ook moeten documenteren wat de validatieregels zijn. Dus alleen ideeën zijn goed maar er is extra koffie en een koek voor mensen die zo'n idee ook omzetten naar een functionele beschrijving. 
+Dan ben je waarschijnlijk zeer waardevol in uitdenken van analyses die nuttig zijn voor de fiscale, controle of samenstelpraktijk. Dat moet leiden tot een functioneel ontwerp dat duidelijk genoeg is voor een data-analist om uit te werken. De simpele opmerking 'validatie van BTW nummers' als idee volstaat niet. Je zult dan ook moeten documenteren wat de validatieregels zijn. Dus alleen ideeën zijn goed maar er is extra koffie en een koek voor mensen die zo'n idee ook omzetten naar een functionele beschrijving. 
 * Daar hebben we een template voor gemaakt die je kunt hanteren (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/A004-Inzicht-in-inkopen-verkopen-per-relatie)). Je mag dit ook in bijvoorbeeld Word documenteren, als de structuur maar gevolgd wordt. Dit kan dan later online gezet worden.
 * Overigens is het dan wel handig om geen dingen uit te denken die we al gedocumenteerd heb. Je krijgt daar een goed beeld van via de [overzichtspagina](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses) 
+
+### Resources
+
+Ontwikkelen werkt het beste als je ook iets hebt om mee te werken. 
+* We hebben een aantal auditfiles mogen ontvangen die kun je [hier](https://github.com/AnalyticsLibrary/Analytics/tree/master/A_GENERAL/auditfiles) downloaden. Let op dit zijn niet allemaal Versie 3.2 auditfiles.
+* Een andere standaard die we hopelijk veelvuldig gaan gebruiken is het referentiegrootboekschema. Versie 3.0 is net definitief gemaakt en kun [hier](http://www.referentiegrootboekschema.nl/kbase/index.php?View=download&EntryID=62) vinden.
