@@ -17,4 +17,4 @@ Analyses in de categorie basishygi&euml;ne hebben als doel om generieke controle
 |[B009](https://github.com/AnalyticsLibrary/Analytics/wiki/B009-Aansluiting-sub-cred)|Aansluiting subadministratie crediteuren|
 |[B010](https://github.com/AnalyticsLibrary/Analytics/wiki/B010-Boekingen-buiten-periode)|Boekingen buiten periode|
 |[B011](https://github.com/AnalyticsLibrary/Analytics/wiki/B011-Afwijkende-boekingen-leveranciers)|Afwijkende boekingen leveranciers|
-|[B012](https://github.com/AnalyticsLibrary/Analytics/wiki/B011-Afwijkende-boekingen-leveranciers)|Afwijkende boekingen leveranciers|
+|[B012](https://github.com/AnalyticsLibrary/Analytics/wiki/B012 Benford’s Law)|Benford’s Law|
