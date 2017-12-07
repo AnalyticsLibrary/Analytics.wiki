@@ -1,8 +1,9 @@
-<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/logo_idea.png" alt="rda logo" title="logo" align="right" width="80" />
+ src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/logo_idea.png" alt="rda logo" title="logo" align="right" width="80" />
 
-## Verstand van IDEA
+## Werken met IDEA en de Analytics Library
 
 Met IDEA bent u in staat gegevens uit nagenoeg alle bronsystemen – ongeacht of het gaat om mainframes, PC’s of printrapporten – in te lezen en te evalueren. Met IDEA kunt u bovendien snel en tijdig problemen identificeren. Zo heeft u de mogelijkheid om interne processen te optimaliseren, risico’s te beperken en fouten te vermijden. 
+
 Per analyse is een wiki-pagina beschikbaar waarin een functionele beschrijving van de analyse is opgenomen (ook gelden voor andere oplossingen dan IDEA).
 
 De batchbestanden waarin de scripts voor IDEA zijn beschreven kunnen, door de gebruiker in de map Macro's.ILB geplaatst worden en om vervolgens vanuit IDEA uit te voeren via het tabblad Macro’s en vervolgens de optie Afspelen.
