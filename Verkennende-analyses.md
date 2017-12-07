@@ -11,3 +11,4 @@ Verkennende analyses hebben als doel op efficiënte wijze inzicht te verkrijgen 
 |[A003](https://github.com/AnalyticsLibrary/Analytics/wiki/A003-Overzicht-memoriaal-boekingen)|Overzicht memoriaal boekingen|
 |[A004](https://github.com/AnalyticsLibrary/Analytics/wiki/A004-Inzicht-in-inkopen-verkopen-per-relatie)|Inzicht in inkopen/verkopen per relatie|
 |[A005](https://github.com/AnalyticsLibrary/Analytics/wiki/A005-masterdata-relaties)|Inzicht in masterdata relaties|
+|[A006](https://github.com/AnalyticsLibrary/Analytics/wiki/A006-totalen-per-dagboek)|Inzicht in totalen per dagboek|
