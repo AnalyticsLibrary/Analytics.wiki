@@ -20,6 +20,7 @@ Algemeen
 * [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/Easy2Analyse-Conventies)
 
 [IDEA](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA)
+* [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/IDEA-Conventies)
 
 [Invantive-SQL](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL)
 * [Algemeen](https://github.com/AnalyticsLibrary/Analytics/wiki/Invantive-SQL)
