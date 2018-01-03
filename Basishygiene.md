@@ -13,8 +13,8 @@ Analyses in de categorie basishygi&euml;ne hebben als doel om generieke controle
 |[B005](https://github.com/AnalyticsLibrary/Analytics/wiki/B005-Controle-ongebruikelijke-contante-trx)|Controle ongebruikelijke kastransacties|
 |[B006](https://github.com/AnalyticsLibrary/Analytics/wiki/B006-Credit-notas-verkopen)|Overzicht creditnota's verkopen|
 |[B007](https://github.com/AnalyticsLibrary/Analytics/wiki/B007-Credit-notas-inkopen)|Overzicht creditnota's inkopen|
-|[B008](https://github.com/AnalyticsLibrary/Analytics/wiki/B008-Aansluiting-sub-deb)|Aansluiting subadministratie debiteuren|
-|[B009](https://github.com/AnalyticsLibrary/Analytics/wiki/B009-Aansluiting-sub-cred)|Aansluiting subadministratie crediteuren|
+|B008|Aansluiting subadministratie debiteuren|
+|B009|Aansluiting subadministratie crediteuren|
 |[B010](https://github.com/AnalyticsLibrary/Analytics/wiki/B010-Boekingen-buiten-periode)|Boekingen buiten periode|
 |[B011](https://github.com/AnalyticsLibrary/Analytics/wiki/B011-Afwijkende-boekingen-leveranciers)|Afwijkende boekingen leveranciers|
 |[B012](https://github.com/AnalyticsLibrary/Analytics/wiki/B012-Benfords-Law)|Benford’s Law|
