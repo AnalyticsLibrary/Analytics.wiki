@@ -11,3 +11,4 @@
 |Verwijzingen|[Easy2Analyse script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B6_E2A/E2A_A004.txt)|
 ||[Power BI](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B4_PowerBI/AnalyticsLibrary%20A001%20tm%20A005%20-%20V1%2020170630%20-%20met%20test%20audtfiles.pbix)|
 ||[Lavastorm](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B3_Lavastorm/A004.txt)|
+||[SQLlite](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B5_SQL/A004%20SQL(ite)%20Totalen%20per%20relatie.txt)|
