@@ -9,4 +9,4 @@
 |Gebruikte data|XAF: `transactions`|
 |Randvoorwaarden||
 |Overige opmerkingen||
-|Verwijzingen||
+|Verwijzingen|[SQLLite](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B5_SQL/B012%20(SQL).txt)|
