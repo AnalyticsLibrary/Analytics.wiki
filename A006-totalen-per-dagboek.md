@@ -9,5 +9,5 @@
 |Gebruikte data|XAF: `transactions`, `journals`|
 |Randvoorwaarden|geen|
 |Verwijzingen||
-
+|[A006]|(https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B5_SQL/A006%20SQL(ite)%20dagboektotalen.txt)|
 
