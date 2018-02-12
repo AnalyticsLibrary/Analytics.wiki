@@ -12,3 +12,4 @@ Naast de analyses zelf biedt Easy2Analyse nog diverse waardevolle functies. Om e
 Technische vereisten
 De Auditfiles Analyser & Reporter kan op elke versie van Windows worden uitgevoerd. 
 Het programma kan zowel stand-alone als in een centraal te distribueren versie worden geleverd.  Voor installatie is minimaal 20 Mb. vrije schijfruimte vereist. Voor goede prestaties is minimaal 1 Gb. RAM geheugen vereist. Het programma kan echter bestanden van ongelimiteerde grootte inlezen.
+[Bezoek de website van Easy2Analyse](https://www.Easy2Analyse.nl)
