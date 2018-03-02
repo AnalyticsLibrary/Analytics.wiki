@@ -1,14 +1,12 @@
 <img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/RDA_img.png"
  alt="rda logo" title="logo" align="right" width="80"/>
-## DE MEGA TO DO LIJST VOOR 7 DECEMBER 2017
+## Analytics Library
 
-Deze pagina is geschreven voor allen die 7 december in Rotterdam zijn voor de eerste fysieke bijeenkomst van de Analytics Library. Het spreekt voor zich dat we de dag beginnen met een gezamenlijke aftrap. Maar daarna is het toch echt de bedoeling dat we aan de bak gaan. Het zou dan natuurlijk fantastisch zijn als al dat enthousiasme (en veel koffie) ook daadwerkelijk gaan leiden tot bruikbare output. Een beetje structuur is dan ook wel handig. 
-
-Dus om te zorgen dat iedereen letterlijk en figuurlijk op dezelfde pagina zit, hieronder een overzicht van zaken die we kunnen doen en de tips die daarbij horen. 
+Je bent beland op de Wiki van het Analytics Library project. Het open source initiatief voor data-analyse in het domein van accountants en fiscalisten. Als jij hier mee bezig bent en je wilt graag kennis delen met gelijkgestemden, dan ben je op de luiste plek beland. Hieronder vind je een aantal aandachtsgebieden maar als je eerst van gedachten wilt wisselen met de organisatoren, stuur dan een mailtje naar info@analyticslibrary.nl met je contactgevens. Dan nemen we z.s.m. contact me je op.
 
 ### Vaardig met IDEA?
 
-Dan ben je op de juiste plek beland. De IDEA gemeenschap heeft tot op heden nog niets van zich laten horen `crickets`. Werk aan de winkel dus met:
+Dan ben je op de juiste plek beland. Alhoewel er al zeker gewerkt is aan IDEA, staat er nog vrij weinig online.. Werk aan de winkel dus met:
 * beschrijven hoe analyse scripts het beste gedeeld kunnen worden via github
 * beschrijven hoe andere IDEA gebruikers gebruik kunnen maken van die analyses (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL))
 * Bepalen en beschrijven welke conventies wenselijk zijn. Hier is wellicht al een best practice voor zie [hier](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies) ook een voorbeeld)
@@ -37,7 +35,7 @@ Er is een beginnetje gemaakt voor SQL door de goede mensen van `invantive` die o
 
 ### Salarissen jouw ding?
 
-Er is ook nog zoiets als het auditfile salarissen (XAS). WE denken dat er qua controle en advies veel waarde in zit dus zeker ook iets om op te nemen in de library. `Erik van Strien` en `Belinda Dewnarain` gaan zich hier op focussen dus haak bij hen aan als je hier een bijdrage aan wil leveren.
+Er is ook nog zoiets als het auditfile salarissen (XAS). WE denken dat er qua controle en advies veel waarde in zit dus zeker ook iets om op te nemen in de library.
 
 ### Kan je niks maar heb je verstand van accountancy
 
