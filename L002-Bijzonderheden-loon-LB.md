@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
+|Omschrijving|Bijzonderheden in loon LB|
+|Doelstelling|Vaststellen of er werknemers zijn met bijzonderheden in het loon LB|
+|Functionele beschrijving|Controle op werknemers die wel loon voor loonheffing hebben maar geen loon SV. Dit vereist dat je eerst de totalen per werknemer per jaar berekent en vervolgens filters op alle werknemers waar het `LnLbPh` > 0 en het `LnSV` = 0.<br/><br/>Controle van negatief loon LB: alle medewerkers die in één of meerdere periodes een negatief `LnLbPh` hebben.|
+|Gebruikte data|`xas`|
 |Randvoorwaarden|geen|
 |Verwijzing||
