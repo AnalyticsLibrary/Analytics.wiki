@@ -4,12 +4,14 @@ Algemeen
 * [Bijdragen aan de RDA](https://github.com/AnalyticsLibrary/Analytics/wiki/Bijdragen-aan-de-RDA)
 * [Resources en contact](https://github.com/AnalyticsLibrary/Analytics/wiki/Resources-en-contact)
 
-[Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses)
+[XAF Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/XAF_Analyses)
 * [A - Verkennende analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/Verkennende-analyses)
 * [B - Basishygi&euml;ne](https://github.com/AnalyticsLibrary/Analytics/wiki/Basishygiene)
 * [C - Financi&euml;ring en werkkapitaal](https://github.com/AnalyticsLibrary/Analytics/wiki/Financiering-en-werkkapitaal)
 * [G - Salaris en loonbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Salaris-en-loonbelasting)
 * [H - Omzetbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Omzetbelasting)
+
+[XAS Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/XAS_Analyses)
 
 [ACL](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL)
 * [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies)
