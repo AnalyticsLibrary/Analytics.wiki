@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
+|Omschrijving|Reiskosten bij verhuizing|
+|Doelstelling|Controle van uitbetaalde netto reiskosten bij medewerkers met meer dan 1 adres|
+|Functionele beschrijving|Indien medewerkers gedurende het jaar verhuizen, is het van belang dat eventueel toegekende netto reiskosten worden aangepast. Of hiervan sprake is kan worden vastgesteld door medewerkers te selecteren die gedurende het jaar meer dan 1 adres hebben.<br /><br />Helaas is niet eenduidig vast te stellen of sprake is van netto uitbetaalde reiskosten. |
 |Gebruikte data||
 |Randvoorwaarden|geen|
 |Verwijzing||
