@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving||
-|Doelstelling||
-|Functionele beschrijving||
-|Gebruikte data||
+|Omschrijving|Gemoedsbezwaarden|
+|Doelstelling|Werknemers met gemoedsbezwaarden kunnen gebruik maken van afwijkende premies werknemersverzekeringen|
+|Functionele beschrijving|Gemoedsbezwaarden betalen afwijkende premies voor werknemersverzekeringen. Dit is echter alleen toegestaan indien hiervoor een beschikking is afgegeven. In het `xas` bestand is in het veld ‘IndGembez’ de waarde ‘J’ opgenomen als sprake is van een gemoedsbezwaarden - in dat geval dient een beschikking aanwezig te zijn.|
+|Gebruikte data|`xas`|
 |Randvoorwaarden|geen|
 |Verwijzing||
