@@ -41,7 +41,7 @@ Er is ook nog zoiets als het auditfile salarissen (XAS). WE denken dat er qua co
 
 Dan ben je waarschijnlijk zeer waardevol in uitdenken van analyses die nuttig zijn voor de fiscale, controle of samenstelpraktijk. Dat moet leiden tot een functioneel ontwerp dat duidelijk genoeg is voor een data-analist om uit te werken. De simpele opmerking 'validatie van BTW nummers' als idee volstaat niet. Je zult dan ook moeten documenteren wat de validatieregels zijn. Dus alleen ideeën zijn goed maar er is extra koffie en een koek voor mensen die zo'n idee ook omzetten naar een functionele beschrijving. 
 * Daar hebben we een template voor gemaakt die je kunt hanteren (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/A004-Inzicht-in-inkopen-verkopen-per-relatie)). Je mag dit ook in bijvoorbeeld Word documenteren, als de structuur maar gevolgd wordt. Dit kan dan later online gezet worden.
-* Overigens is het dan wel handig om geen dingen uit te denken die we al gedocumenteerd heb. Je krijgt daar een goed beeld van via de [overzichtspagina](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses) 
+* Overigens is het dan wel handig om geen dingen uit te denken die we al gedocumenteerd heb. Je krijgt daar een goed beeld van via de [overzichtspagina](https://github.com/AnalyticsLibrary/Analytics/wiki/XAF_Analyses) 
 
 ### Referentiegrootboekschema
 
