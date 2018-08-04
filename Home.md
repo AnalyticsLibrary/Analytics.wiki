@@ -10,7 +10,7 @@ Dan ben je op de juiste plek beland. Alhoewel er al zeker gewerkt is aan IDEA, s
 * beschrijven hoe analyse scripts het beste gedeeld kunnen worden via github
 * beschrijven hoe andere IDEA gebruikers gebruik kunnen maken van die analyses (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL))
 * Bepalen en beschrijven welke conventies wenselijk zijn. Hier is wellicht al een best practice voor zie [hier](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies) ook een voorbeeld)
-* Scripts uitwerken. Er zijn al ongeveer [30 functionele beschrijvingen](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses) die je zou kunnen uitwerken voor IDEA. Het lijkt logisch om de eerder genoemden stappen uit te werken alvorens diep in de scripts te duiken. 
+* Scripts uitwerken. Er zijn al ongeveer [30 functionele beschrijvingen](https://github.com/AnalyticsLibrary/Analytics/wiki/XAF_Analyses) die je zou kunnen uitwerken voor IDEA. Het lijkt logisch om de eerder genoemden stappen uit te werken alvorens diep in de scripts te duiken. 
 
 ### ACL Pro?
 
