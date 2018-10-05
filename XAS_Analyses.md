@@ -13,7 +13,7 @@
 |[L007](https://github.com/AnalyticsLibrary/Analytics/wiki/L007-IBAN-nummers)|IBAN nummers|
 |[L008](https://github.com/AnalyticsLibrary/Analytics/wiki/L008-Bijtelling)|Bijtelling|
 |[L009](https://github.com/AnalyticsLibrary/Analytics/wiki/L009-Controle-reiskosten)|Controle reiskosten|
-|[L010](https://github.com/AnalyticsLibrary/Analytics/wiki/L010-Controle-op-afwijkende indicatie-verzekeringen)|Controle op afwijkende indicatie verzekeringen|
+|[L010](https://github.com/AnalyticsLibrary/Analytics/wiki/L010-Controle-op-afwijkende-indicatie-verzekeringen)|Controle op afwijkende indicatie verzekeringen|
 |[L011](https://github.com/AnalyticsLibrary/Analytics/wiki/L011-Controle-wijziging-van-indicatie-verzekeringen-binnen-inkomstenverhouding)|Controle wijziging van indicatie verzekeringen binnen inkomstenverhouding|
 |[L012](https://github.com/AnalyticsLibrary/Analytics/wiki/L012-Controle-code-aard-arbeidsverhouding-en-indicatie-verzekeringen)|Controle code aard arbeidsverhouding en indicatie verzekeringen|
 |[L013](https://github.com/AnalyticsLibrary/Analytics/wiki/L013-Controle-gebruikte-(kleur)-loonheffingentabel-en-inkomstenverhouding)|Controle gebruikte (kleur) loonheffingentabel en inkomstenverhouding|
