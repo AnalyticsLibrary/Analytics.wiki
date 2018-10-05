@@ -3,9 +3,9 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving|Controle code aard arbeidsverhouding en indicatie verzekeringen|
-|Doelstelling|Vaststellen of er een logisch verband is tussen de indicatie verzekering in combinatie met de aard arbeidsverhouding|
-|Functionele beschrijving|**Signalering van inconsistenties** De gehanteerde tabel wordt vastgelegd in de velden `xml tag: IndWIA`, `xml tag: IndZW`, `xml tag: IndWW`, `xml tag: IndZvw`, `xml tag: IndWAO`, `xml tag: CdZvw` en `xml tag: SrtInkCd`. De meest voorkomende soort arbeidsverhouding (15) heeft meestal de combinatie: `xml tag: IndWIA`, `code list: Logische eenheid (subset selected)` en `J Ja`. Indien bij deze arbeidsverhouding afwijkende waardes worden aangetroffen, dient dit te worden gecontroleerd op juistheid.|
+|Omschrijving|Controle op afwijkende indicatie verzekeringen|
+|Doelstelling|Vaststellen of sprake is van afwijkende indicatie verzekeringen|
+|Functionele beschrijving|Signalering van werknemers waarbij een afwijkende indicatie verzekering worden gehanteerd. De code wordt vastgelegd in de velden `xml tag: IndWIA`, `xml tag: IndZW`, `xml tag: IndWW`, `xml tag: IndZvw`, `xml tag: IndWAO` en `xml tag: CdZvw`. In deze analyse wordt verondersteld in principe iedereen (standaard) verzekerd is. Het script analyseert welke werknemers een afwijkende indicatie verzekering hebben (wat niet gelijk is aan ja). Bij code nee zit eventueel een financieel risico. Voor code ZvW geld als de code ongelijk is aan `k`.|
 |Gebruikte data|`xas`|
 |Randvoorwaarden|geen|
 |Verwijzing||
