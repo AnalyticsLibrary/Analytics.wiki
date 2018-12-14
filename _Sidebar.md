@@ -13,6 +13,8 @@ Algemeen
 
 [XAS Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/XAS_Analyses)
 
+[XAA Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/XAA_Analyses)
+
 [ACL](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL)
 * [Conventies](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies)
 * [Import](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Import)
