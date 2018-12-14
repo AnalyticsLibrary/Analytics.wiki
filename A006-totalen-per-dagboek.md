@@ -9,5 +9,5 @@
 |Gebruikte data|XAF: `transactions`, `journals`|
 |Randvoorwaarden|geen|
 |Verwijzingen||
+||[IDEA script](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B7_IDEA/A006%20-%20Inzicht%20in%20totalen%20per%20dagboek.iss)|
 ||[SQLlite](https://github.com/AnalyticsLibrary/Analytics/blob/master/B_ANALYTICS/B5_SQL/A006%20SQL(ite)%20dagboektotalen.txt)|
-
