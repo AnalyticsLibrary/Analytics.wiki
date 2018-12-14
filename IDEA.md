@@ -1,4 +1,4 @@
- src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/logo_idea.png" alt="rda logo" title="logo" align="right" width="80" />
+<img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/logo_idea.png" alt="rda logo" title="logo" align="right" width="80" />
 
 ## Werken met IDEA en de Analytics Library
 
