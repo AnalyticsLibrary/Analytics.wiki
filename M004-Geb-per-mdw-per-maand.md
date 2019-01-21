@@ -3,7 +3,7 @@
 
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
-|Omschrijving|Kassagebeurtenissen per medewerker per maand|
+|Omschrijving|Kassagebeurtenissen|
 |Doelstelling|Inzicht in kassagebeurtenissen per medewerker per maand|
 |Functionele beschrijving|Count van `event.eventID` gegroepeerd per `EmplID` en `maand in eventDate`|
 |Gebruikte data|`xaa`|
