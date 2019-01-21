@@ -14,4 +14,4 @@
 |[M008](https://github.com/AnalyticsLibrary/Analytics/wiki/M008-Aanwezigheid-gebruikers)|Aanwezigheid van gebruikers|
 |[M009](https://github.com/AnalyticsLibrary/Analytics/wiki/M009-Rapportage-stamtabellen)|Rapportage stamtabellen|
 |[M010](https://github.com/AnalyticsLibrary/Analytics/wiki/M010-Correcties-binnen-bon)|Overzicht correcties binnen bon|
-|[M011](https://github.com/AnalyticsLibrary/Analytics/wiki/M011-Overzicht-bijzondere-trx|Overzicht bijzondere transacties|
+|[M011](https://github.com/AnalyticsLibrary/Analytics/wiki/M011-Overzicht-bijzondere-trx)|Overzicht bijzondere transacties|
