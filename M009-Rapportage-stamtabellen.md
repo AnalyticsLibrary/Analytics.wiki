@@ -5,7 +5,7 @@
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving|Stamtabellen|
 |Doelstelling|Rapport met stamtabellen (artikelen prijzen, prijswijzigingen) |
-|Functionele beschrijving|Per dag op basis van Tijdstip laatste transactie min tijdstip eerste transactie|
+|Functionele beschrijving||
 |Gebruikte data|`xaa`|
 |Randvoorwaarden|geen|
 |Verwijzing||
