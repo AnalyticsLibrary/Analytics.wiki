@@ -4,7 +4,7 @@
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving|Benford's law|
-|Doelstelling|Sigalering van potentiële manipulatie van data m.b.v. Benford's law|
+|Doelstelling|Signalering van potentiële manipulatie van data m.b.v. Benford's law|
 |Functionele beschrijving|Toepassen Benford's Law op `ctLine.lineAmntex`|
 |Gebruikte data|`xaa`|
 |Randvoorwaarden|geen|
