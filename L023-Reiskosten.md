@@ -4,7 +4,7 @@
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving|Zakelijke reiskostenvergoeding|
-|Doelstelling|Inzicht verkrijgen en betaalde zakelijke reiskostenvergoeding (kilometervergoeding belast/onbelast deel)|
+|Doelstelling|Inzicht verkrijgen in betaalde zakelijke reiskostenvergoeding (kilometervergoeding belast/onbelast deel)|
 |Functionele beschrijving|****|
 |Gebruikte data|`xas`|
 |Randvoorwaarden|geen|
