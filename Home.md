@@ -4,14 +4,6 @@
 
 Je bent beland op de Wiki van het Analytics Library project. Het open source initiatief voor data-analyse in het domein van accountants en fiscalisten. Als jij hier mee bezig bent en je wilt graag kennis delen met gelijkgestemden, dan ben je op de luiste plek beland. Hieronder vind je een aantal aandachtsgebieden maar als je eerst van gedachten wilt wisselen met de organisatoren, stuur dan een mailtje naar info@analyticslibrary.nl met je contactgevens. Dan nemen we z.s.m. contact me je op.
 
-### Vaardig met IDEA?
-
-Dan ben je op de juiste plek beland. Alhoewel er al zeker gewerkt is aan IDEA, staat er nog vrij weinig online.. Werk aan de winkel dus met:
-* beschrijven hoe analyse scripts het beste gedeeld kunnen worden via github
-* beschrijven hoe andere IDEA gebruikers gebruik kunnen maken van die analyses (zie [bijvoorbeeld](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL))
-* Bepalen en beschrijven welke conventies wenselijk zijn. Hier is wellicht al een best practice voor zie [hier](https://github.com/AnalyticsLibrary/Analytics/wiki/ACL-Conventies) ook een voorbeeld)
-* Scripts uitwerken. Er zijn al ongeveer [30 functionele beschrijvingen](https://github.com/AnalyticsLibrary/Analytics/wiki/XAF_Analyses) die je zou kunnen uitwerken voor IDEA. Het lijkt logisch om de eerder genoemden stappen uit te werken alvorens diep in de scripts te duiken. 
-
 ### Hackathon. Iets voor jou?
 
 Op 5 april is er weer een bijeenkomst voor het Analytics Library project. We gaan dan aan de slag met het functioneel en technisch uitwerken van analyses die je kunt uitvoeren op auditfiles (denk financieel, salarissen maar ook ritregistratie of afrekensystemen). 
