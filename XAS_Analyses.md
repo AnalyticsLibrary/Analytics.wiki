@@ -1,23 +1,17 @@
 <img src="https://github.com/AnalyticsLibrary/Analytics/blob/master/A_GENERAL/images/RDA_img.png"
  alt="rda logo" title="logo" align="right" width="80"/>
-## Functionele beschrijvingen - `salarissen op xas`
+## Functionele beschrijvingen - `afrekensystemen op XAA`
 
 |Referentie|Beschrijving                                                                                   |
 |:---------|:----------------------------------------------------------------------------------------------|
-|[L001](https://github.com/AnalyticsLibrary/Analytics/wiki/L001-Toepassing-tabellen)|Toepassing tabellen|
-|[L002](https://github.com/AnalyticsLibrary/Analytics/wiki/L002-Bijzonderheden-loon-LB)|Bijzonderheden in het loon LB/SV|
-|[L003](https://github.com/AnalyticsLibrary/Analytics/wiki/L003-Netto-vergoedingen)|Netto vergoedingen|
-|[L004](https://github.com/AnalyticsLibrary/Analytics/wiki/L004-Toepassing-premiekortingen)|Toepassing premiekortingen|
-|[L005](https://github.com/AnalyticsLibrary/Analytics/wiki/L005-Eigen-risicodragerschap)|Eigen risicodragerschap|
-|[L006](https://github.com/AnalyticsLibrary/Analytics/wiki/L006-Gemoedsbezwaarden)|Gemoedsbezwaarden|
-|[L007](https://github.com/AnalyticsLibrary/Analytics/wiki/L007-IBAN-nummers)|IBAN nummers|
-|[L008](https://github.com/AnalyticsLibrary/Analytics/wiki/L008-Bijtelling)|Bijtelling|
-|[L009](https://github.com/AnalyticsLibrary/Analytics/wiki/L009-Controle-reiskosten)|Controle reiskosten|
-|[L010](https://github.com/AnalyticsLibrary/Analytics/wiki/L010-Controle-op-afwijkende-indicatie-verzekeringen)|Controle op afwijkende indicatie verzekeringen|
-|[L011](https://github.com/AnalyticsLibrary/Analytics/wiki/L011-Controle-wijziging-van-indicatie-verzekeringen-binnen-inkomstenverhouding)|Controle wijziging van indicatie verzekeringen binnen inkomstenverhouding|
-|[L012](https://github.com/AnalyticsLibrary/Analytics/wiki/L012-Controle-code-aard-arbeidsverhouding-en-indicatie-verzekeringen)|Controle code aard arbeidsverhouding en indicatie verzekeringen|
-|[L013](https://github.com/AnalyticsLibrary/Analytics/wiki/L013-Controle-gebruikte-(kleur)-loonheffingentabel-en-inkomstenverhouding)|Controle gebruikte (kleur) loonheffingentabel en inkomstenverhouding|
-|[L014](https://github.com/AnalyticsLibrary/Analytics/wiki/L014-Controle-percentages-werknemersverzekeringen)|Controle percentages werknemersverzekeringen|
-|[L015](https://github.com/AnalyticsLibrary/Analytics/wiki/L015-Controle-van-de-berekende-premies-werknemersverzekeringen-voor-stagiaires-die-na-stage-indienst-komen)|Controle van de berekende premies werknemersverzekeringen voor stagiaires die na stage indienst komen|
-|[L016](https://github.com/AnalyticsLibrary/Analytics/wiki/L016-Controle-berekende-premie-ZvW-bij-uitkering-transitievergoeding)|Controle berekende premie ZvW bij uitkering transitievergoeding|
-|[L017](https://github.com/AnalyticsLibrary/Analytics/wiki/L017-Controle-Nihilaangifte)|Controle Nihilaangifte|
+|[M001](https://github.com/AnalyticsLibrary/Analytics/wiki/M001-Inzicht-in-omzet)|Inzicht in omzet|
+|[M002](https://github.com/AnalyticsLibrary/Analytics/wiki/M002-Benfords-law)|Benford's Law|
+|[M003](https://github.com/AnalyticsLibrary/Analytics/wiki/M003-Totaal-regel-controle)|Controle kassabontotaal met regels|
+|[M004](https://github.com/AnalyticsLibrary/Analytics/wiki/M004-Geb-per-mdw-per-maand)|Kassagebeurtenissen per medewerker per maand|
+|[M005](https://github.com/AnalyticsLibrary/Analytics/wiki/M005-Trx-per-mdw-per-maand)|Transactieregels per medewerker per maand|
+|[M006](https://github.com/AnalyticsLibrary/Analytics/wiki/M006-Prijzen-per-artikel)|Prijzen per artikel|
+|[M007](https://github.com/AnalyticsLibrary/Analytics/wiki/M007-Acties-per-gebruiker)|Acties per gebruiker|
+|[M008](https://github.com/AnalyticsLibrary/Analytics/wiki/M008-Aanwezigheid-gebruikers)|Aanwezigheid van gebruikers|
+|[M009](https://github.com/AnalyticsLibrary/Analytics/wiki/M009-Rapportage-stamtabellen)|Rapportage stamtabellen|
+|[M010](https://github.com/AnalyticsLibrary/Analytics/wiki/M010-Correcties-binnen-bon)|Overzicht correcties binnen bon|
+|[M011](https://github.com/AnalyticsLibrary/Analytics/wiki/M011-Overzicht-bijzondere-trx|Overzicht bijzondere transacties|
