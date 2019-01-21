@@ -4,7 +4,7 @@
 |sectie|toelichting|
 |:--------------------|:---------------------------------------------------------|
 |Omschrijving|Internetvergoeding/thuiswerken|
-|Doelstelling|Inzicht krijgen in betaalden Internetvergoeding/thuiswerken (onbelast hoogte bedrag)|
+|Doelstelling|Inzicht krijgen in betaalde internetvergoeding/thuiswerken (onbelast hoogte bedrag)|
 |Functionele beschrijving|****|
 |Gebruikte data|`xas`|
 |Randvoorwaarden|geen|
