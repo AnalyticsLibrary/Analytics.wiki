@@ -15,3 +15,5 @@
 |[M009](https://github.com/AnalyticsLibrary/Analytics/wiki/M009-Rapportage-stamtabellen)|Rapportage stamtabellen|
 |[M010](https://github.com/AnalyticsLibrary/Analytics/wiki/M010-Correcties-binnen-bon)|Overzicht correcties binnen bon|
 |[M011](https://github.com/AnalyticsLibrary/Analytics/wiki/M011-Overzicht-bijzondere-trx)|Overzicht bijzondere transacties|
+|[M012](https://github.com/AnalyticsLibrary/Analytics/wiki/M012-Trainingsstand)|Overzicht van transacties geboekt in trainingsstand|
+|[M013](https://github.com/AnalyticsLibrary/Analytics/wiki/M013-Geen-omzet)|Overzicht van dagen zonder omzet|
