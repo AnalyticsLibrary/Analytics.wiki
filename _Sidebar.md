@@ -10,6 +10,7 @@ Algemeen
 * [C - Financi&euml;ring en werkkapitaal](https://github.com/AnalyticsLibrary/Analytics/wiki/Financiering-en-werkkapitaal)
 * [G - Salaris en loonbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Salaris-en-loonbelasting)
 * [H - Omzetbelasting](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Omzetbelasting)
+* [I - Faillissementen](https://github.com/AnalyticsLibrary/Analytics/wiki/Analyses-Faillissementen)
 
 [XAS Analyses](https://github.com/AnalyticsLibrary/Analytics/wiki/XAS_Analyses)
 
